@@ -22,7 +22,7 @@ Snap Map es un mapa interactivo que permite compartir la ubicación en tiempo re
 
 ---
 
-## 👨‍👩‍👧‍👦 Centro para Familias (Family Center)
+## 👨‍👩‍👧‍👦 Centro para Familias (Family Center - Actualizado Enero 2026)
 
 Esta herramienta permite a los padres supervisar con quién interactúan sus hijos sin invadir su privacidad leyendo el contenido de los mensajes.
 
@@ -30,6 +30,18 @@ Esta herramienta permite a los padres supervisar con quién interactúan sus hij
 1. **Ver su lista de amigos:** Ver a quién han añadido recientemente.
 2. **Ver con quién han chateado:** No el contenido, pero sí la lista de personas en los últimos 7 días.
 3. **Reportar cuentas discretamente:** Si ves una cuenta sospechosa en su lista, puedes reportarla directamente a los equipos de seguridad de Snapchat.
+
+**Nuevas Características (Enero 2026):**
+4. **Insights de Tiempo de Pantalla:** Ver el tiempo promedio diario que tu adolescente pasa en Snapchat durante la semana anterior, desglosado por actividad:
+   - Chatting con amigos
+   - Creando con la Cámara (Snaps)
+   - Explorando con Snap Map
+   - Viendo contenido en Spotlight y Stories
+5. **Trust Signals para Nuevos Amigos:** Cuando tu adolescente añade un nuevo amigo, ahora puedes ver cómo podría conocer a esa persona:
+   - ¿Tienen amigos en común?
+   - ¿Está guardado en su agenda de contactos?
+   - ¿A qué comunidades pertenecen?
+6. **Programa de Seguridad "The Keys":** Curso interactivo integrado directamente en Family Center para educar a adolescentes y familias sobre riesgos online y cómo protegerse juntos.
 
 ---
 
@@ -62,5 +74,5 @@ Es vital que los adolescentes entiendan que **"que desaparezca no significa que 
 
 ---
 
-**📅 Última actualización:** 17 de Marzo de 2026  
+**📅 Última actualización:** 2 de Noviembre de 2026
 **🔗 Consulta también:** [Seguridad en Instagram]({{ site.baseurl }}/seguridad-instagram-threads/) | [Casos de Cyberbullying]({{ site.baseurl }}/casos-uso-especificos/#cyberbullying)

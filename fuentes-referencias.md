@@ -556,13 +556,15 @@ CONTRIBUCIÓN A ESTA BIBLIOTECA:
 #### **Circle Home Plus**
 ```
 SITIO WEB: meetcircle.com
-SOPORTE: support.meetcircle.com  
+SOPORTE: support.meetcircle.com
 ENFOQUE: Network-level parental controls para hogares
 SERVICIOS RELEVANTES:
 • Device-level time limits y content filtering
 • Usage tracking y reporting
 • Pause internet functionality
 • Age-based default settings
+• Mobile management (Wi-Fi + datos) con Circle Go
+• Location tracking
 
 CONTRIBUCIÓN A ESTA BIBLIOTECA:
 • Consumer-friendly network control solution
@@ -570,7 +572,7 @@ CONTRIBUCIÓN A ESTA BIBLIOTECA:
 • Non-technical setup process
 • Comprehensive usage monitoring
 
-ESTADO: Discontinuado por Disney, pero referencias mantenidas para alternatives
+ESTADO: ACTIVO (2ª generación). Circle Home Plus sigue disponible y soportado. Circle Home (1ª generación con Disney) está en "Limited Support" desde 2019. Nota: Circle ahora es parte de la familia Aura, pero Circle Home Plus continúa como producto principal. Precio: ~$129 hardware + $9.99/mes o $129/año suscripción.
 ```
 
 #### **Bark**

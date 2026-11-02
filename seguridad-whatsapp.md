@@ -13,17 +13,105 @@ WhatsApp y Telegram son las plataformas de mensajería favoritas de los jóvenes
 
 ---
 
+## 🛡️ Controles Parentales de WhatsApp (Novedad 2026)
+
+### **👨‍👩‍👧‍👦 Controles Parentales para Adolescentes (13-17 años)**
+
+WhatsApp ha introducido controles parentales opcionales que permiten a los padres gestionar partes de la experiencia de sus adolescentes sin acceder a sus conversaciones privadas.
+
+**Características Principales:**
+
+#### **Gestión de Configuraciones de Privacidad**
+- Los padres pueden elegir configuraciones de privacidad apropiadas para su adolescente:
+  - Quién puede ver su foto de perfil
+  - Quién puede añadirlo a grupos
+  - Quién puede ver su estado en línea ("Last Seen" y Online)
+- **Sistema de PIN Parental:** Si el adolescente quiere relajar cualquier configuración protegida por el padre, necesitará aprobación usando un PIN de 6 dígitos establecido por el padre
+- El adolescente no puede revertir cambios de configuración gestionados por el padre sin el PIN
+
+#### **Control de Características (Channels, Status, Meta AI)**
+- **Channels:** Los padres pueden:
+  - Permitir acceso a todos los Channels
+  - Limitar al adolescente a Channels aprobados por los padres
+  - Bloquear completamente el acceso a Channels
+  - Prevenir que el adolescente cree su propio Channel
+- **Status:** Los padres pueden decidir:
+  - Cuyas actualizaciones de Status puede ver el adolescente
+  - Quién puede ver las actualizaciones de Status del adolescente
+- **Meta AI:** Los padres pueden elegir entre:
+  - Experiencia estándar Meta AI (13+)
+  - Opción "Limited Content" más estricta que restringe temas que el adolescente puede discutir con la IA
+
+#### **Alertas de Actividad**
+Los padres reciben notificaciones sobre:
+- Cuando el adolescente añade un nuevo contacto
+- Cuando se une o abandona un grupo
+- Cuando un grupo al que pertenece crece significativamente en tamaño
+- Cambios en la foto de perfil (según configuración)
+- Los padres pueden elegir qué notificaciones recibir
+
+#### **Configuración**
+1. Ir a WhatsApp en el teléfono del adolescente
+2. Ajustes → Controles parentales
+3. Confirmar la fecha de nacimiento del adolescente
+4. Seguir las instrucciones para vincular con la cuenta del padre
+5. Establecer un PIN de 6 dígitos para aprobar cambios
+
+**Importante:**
+- Los controles parentales son **opcionales** y se pueden ajustar o desactivar en cualquier momento
+- **Las conversaciones privadas permanecen protegidas** con cifrado de extremo a extremo incluso con controles activados
+- Ni siquiera WhatsApp puede leer los mensajes personales del adolescente
+- La característica se está implementando gradualmente y puede no estar disponible en todas las regiones aún
+
+### **👶 Cuentas Gestionadas por Padres (Menores de 13 años)**
+
+WhatsApp también ha introducido "parent-managed accounts" diseñadas específicamente para pre-adolescentes menores de 13 años.
+
+**Características:**
+- Deben configurarse con un padre o tutor
+- Cuentas simplificadas enfocadas en mensajería privada y llamadas
+- **No incluyen** Meta AI, Channels o Status
+- Los padres pueden:
+  - Revisar solicitudes de mensaje de contactos desconocidos
+  - Decidir quién puede contactar al pre-adolescente
+  - Decidir a qué grupos puede unirse
+  - Gestionar todas las configuraciones de privacidad
+- Todas las configuraciones están protegidas por un PIN parental
+- Solo los padres pueden acceder y cambiar configuraciones
+
+**Configuración:**
+- Requiere el teléfono del pre-adolescente y el dispositivo del padre juntos
+- Proceso de vinculación de cuentas paso a paso
+
+---
+
 ## 🔒 Comprobación de Privacidad (Privacy Checkup)
 
 WhatsApp incluye una herramienta guiada para revisar rápidamente las configuraciones más importantes:
 
 1. Ve a **Ajustes > Privacidad**.
-2. Toca en el banner superior de **"Comprobación de privacidad"**.
-3. Revisa paso a paso:
-   - Quién puede contactarte.
-   - Quién puede ver tu información personal (Foto, Última vez).
-   - Añade más privacidad a tus chats (Bloqueo con huella o cara).
-   - Añade capas de seguridad (Verificación en dos pasos).
+2. Toca en **"Privacy Checkup"** (Comprobación de privacidad).
+3. Revisa paso a paso las 4 secciones:
+
+**Elegir quién puede contactarte:**
+- Quién puede añadirte a grupos
+- Silenciar llamadas de desconocidos
+- Gestionar contactos bloqueados
+
+**Controlar tu información personal:**
+- Quién puede ver tu foto de perfil
+- Quién puede ver tu "Last Seen" y estado en línea
+- Gestionar confirmaciones de lectura (read receipts)
+
+**Añadir más privacidad a tus chats:**
+- Bloqueo con huella digital o cara para abrir chats
+- Gestionar temporizador de mensajes predeterminado
+- Configurar backups con cifrado de extremo a extremo
+
+**Añadir más protección a tu cuenta:**
+- Verificación en dos pasos (Two-step verification)
+- Passkey para iniciar sesión con cara, huella o bloqueo de pantalla
+- Email de recuperación para acceder a tu cuenta
 
 ---
 
@@ -86,5 +174,5 @@ Para evitar que alguien robe la cuenta de WhatsApp de tu hijo (muy común median
 
 ---
 
-**📅 Última actualización:** 17 de Marzo de 2026  
+**📅 Última actualización:** 2 de Noviembre de 2026 (Controles parentales actualizados)
 **🔗 Consulta también:** [Seguridad en Discord]({{ site.baseurl }}/seguridad-discord-padres/) | [Controles en Adolescentes]({{ site.baseurl }}/controles-adolescentes/)

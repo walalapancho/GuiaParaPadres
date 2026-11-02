@@ -73,19 +73,35 @@ permalink: /seguridad-discord-padres/
 
 ---
 
-## 🛡️ Configuraciones de Seguridad Paso a Paso (Actualizado 17 de Marzo de 2026)
+## 🛡️ Configuraciones de Seguridad Paso a Paso (Actualizado 2 de Noviembre de 2026)
 
-### **📱 Centro Familiar de Discord (Novedades 2025/2026)**
+### **📱 Centro Familiar de Discord (Actualizado Septiembre 2026)**
 
 Esta herramienta permite supervisar la actividad sin leer los mensajes privados, manteniendo la confianza.
 
-**Nuevas funciones del Centro Familiar:**
-*   **Permisos Sociales (Social Permissions):** Ahora puedes decidir desde tu cuenta quién puede enviar mensajes directos (DM) a tu hijo (solo amigos o también miembros de servidores).
-*   **Adolescente por Defecto (Teen by Default):** Desde marzo de 2026, Discord aplica automáticamente una privacidad máxima a cuentas de 13-17 años.
-*   **Resumen de Actividad Detallado:** El reporte semanal ahora incluye:
-    *   **Minutos totales** en llamadas de voz y video.
-    *   **Contactos y servidores principales:** Muestra con quién interactuó más el adolescente.
-    *   **Historial de compras** y suscripciones.
+**Funciones del Centro Familiar (Actualización Septiembre 2026):**
+*   **Visibilidad de Actividad (Últimos 7 días):**
+    *   **Amigos Nuevos:** Lista de amigos agregados recientemente con nombres y avatares
+    *   **Usuarios Mensajeados/Llamados:** Personas con las que el adolescente ha chateado o llamado
+    *   **Minutos Totales en Llamadas:** Tiempo total en voz y video (DMs, GDMs y servidores)
+    *   **Top Usuarios y Servidores:** Top 5 usuarios y servidores más frecuentes
+    *   **Compras Totales:** Todas las compras de la última semana (Shop y suscripciones Nitro)
+    *   **Nuevos Servidores:** Servidores recién unidos con nombres, iconos y cantidad de miembros
+
+*   **Controles Gestionados por Guardianes (Nuevos desde Noviembre 2025):**
+    *   **Permisos de Mensajes Directos:** Decide quién puede enviar DMs a tu hijo
+    *   **Filtrado de Contenido Sensible:** Activa o desactiva filtros de contenido sensible
+    *   **Controles de Privacidad:** Gestiona configuraciones seleccionadas de privacidad
+    *   **Límites de Gastos Mensuales:** Establece límites de spending para compras elegibles
+    *   **Horas Offline:** Programa horarios sin acceso (límites de tiempo de pantalla)
+    *   **Visibilidad de Regalos:** Ve regalos enviados al adolescente (quién envió y cuánto)
+
+*   **Notificaciones de Reporte:**
+    *   El adolescente puede optar por notificar al guardián cuando reporta contenido
+    *   El guardián recibe email de notificación (sin detalles del reporte)
+
+*   **Adolescente por Defecto (Teen by Default):**
+    *   Discord aplica automáticamente privacidad máxima a cuentas de 13-17 años
 
 ### **🔧 Configuración Inicial Segura**
 
@@ -352,3 +368,7 @@ Esta herramienta permite supervisar la actividad sin leer los mensajes privados,
 **💡 Recuerda:** El objetivo no es eliminar todos los riesgos (imposible), sino dar a tu adolescente las herramientas y el juicio para navegar Discord de manera segura e independiente. La supervisión efectiva se balancea entre protección y desarrollo de autonomía digital.
 
 **🎯 Enfoque final:** Discord puede ser una herramienta increíble para que tu hijo desarrolle habilidades sociales, explore intereses y aprenda sobre comunidades. Con la supervisión adecuada y comunicación abierta, puede ser una experiencia positiva y formativa.
+
+---
+
+**📅 Última actualización:** 2 de Noviembre de 2026

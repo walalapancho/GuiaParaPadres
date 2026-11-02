@@ -386,26 +386,34 @@ PREGUNTAS PARA ENSEÑAR PENSAMIENTO CRÍTICO:
 
 #### **Herramientas Nativas de TikTok:**
 
-**Family Pairing (Sincronización Familiar) - Novedades 2025/2026:**
+**Family Pairing (Sincronización Familiar) - Actualizado Noviembre 2026:**
 ```
 CONFIGURACIÓN:
 1. Ambos padres e hijo deben tener cuentas TikTok
 2. Ir a Perfil → Menú (☰) → Ajustes y privacidad → Sincronización familiar
 3. Escanear código QR desde la cuenta del hijo para vincularlas
 
-NUEVOS CONTROLES DISPONIBLES (2025-2026):
-• Alertas de Publicación: Recibe una notificación cada vez que tu hijo suba un video o historia.
-• Notificación de Privacidad: Recibe una alerta si el adolescente cambia ajustes críticos de su cuenta.
-• Gestión del Feed STEM: Puedes obligar a que el contenido de Ciencia y Matemáticas esté siempre activo.
-• Tiempo Fuera (Time Away): Programa horarios sin acceso (ej. durante el colegio o dormir).
-• Visibilidad de Contactos: Mira a quién sigue tu hijo y quién lo sigue a él.
-• Desconexión (Wind-Down): Recordatorios con música relajante a partir de las 10 PM.
+CONTROLES DISPONIBLES (Actualización 2025-2026):
+• Alertas de Publicación: Recibe notificación cuando tu hijo sube video, historia o foto visible a otros
+• Visibilidad de Configuraciones de Privacidad: Ve si el adolescente permite descargas, Duet o Stitch
+• Ver Seguidores/Seguidos: Mira quién sigue tu hijo y quién lo sigue
+• Ver Cuentas Bloqueadas: Puedes ver qué cuentas ha bloqueado tu hijo
+• Gestión del Feed (Manage Topics): Ve qué categorías de contenido shapean su feed
+• Alertas de Reporte: Notificación cuando el adolescente reporta un video
+• Tiempo de Pantalla Multi-Dispositivo: El límite aplica en TODOS los dispositivos donde está logueado
+• Código de Acceso Aleatorio: Opción de passcode randomizado tras alcanzar límite de tiempo
+• Tiempo Fuera (Time Away): Blackout programado recurrente con workflow solicitud/aprobación
+• Desconexión (Wind-Down): Recordatorio nocturno para menores de 16 después de 10pm
+• Filtrado de Palabras Clave: Personaliza filtros de contenido por palabras específicas
+• Bloqueo de Cuentas Específicas: Bloquea cuentas específicas del feed de tu hijo
 
 CONTROLES TRADICIONALES:
-• Tiempo de pantalla diario (límite de minutos)
+• Tiempo de pantalla diario (límite de minutos) - por defecto 1 hora para 13-17 años
 • Modo restringido (filtra contenido inapropiado)
 • Mensajes directos (quién puede enviarlos)
 • Búsqueda (activar o desactivar)
+• Dashboard de tiempo de pantalla (últimas 4 semanas)
+• Silenciar notificaciones por horarios (9pm-8am para 13-15, 10pm-8am para 16-17)
 ```
 
 **Limitaciones del Family Pairing:**
@@ -728,6 +736,8 @@ COMUNICACIÓN FAMILIAR:
 **🤝 Recuerda: TikTok no es inherentemente bueno o malo - es una herramienta poderosa. Con la educación, supervisión y comunicación correctas, puede ser una parte positiva y enriquecedora de la experiencia digital de tu hijo.**
 
 ---
+
+**📅 Última actualización:** 2 de Noviembre de 2026
 
 *Documento creado como parte de la Guía para Padres: Controles Parentales*
 *Para guías complementarias, consulta "SeguridadYouTube.md" y otros documentos de esta colección* 
