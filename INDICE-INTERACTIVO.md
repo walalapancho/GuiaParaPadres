@@ -66,10 +66,10 @@ nav_next:
   → [Seguridad YouTube](/GuiaParaPadres/seguridad-youtube/)
   
 - **🎮 Juegos online con desconocidos**
-  → [Seguridad Online 7-10 años](/GuiaParaPadres/seguridad-7-10-anos/)
+  → [Seguridad Online 7-10 años](/GuiaParaPadres/seguridad-7-10-anos/) | [Apps Educativas 7-10 años](/GuiaParaPadres/apps-7-10-anos/)
   
 - **👥 Presión social por menos restricciones**
-  → [Conversaciones familiares](/GuiaParaPadres/controles-adolescentes/#estrategias-de-comunicación-efectiva)
+  → [Conversaciones familiares](/GuiaParaPadres/controles-adolescentes/#estrategias-de-comunicación-efectiva) | [Consumo Activo vs. Pasivo](/GuiaParaPadres/consumo-activo-vs-pasivo/)
 
 ### 🚀 **PREADOLESCENTE (11-14 años)**
 
@@ -78,14 +78,14 @@ nav_next:
 - **📱 Presión por redes sociales (Instagram, Snapchat, TikTok)**
   → [Seguridad en Instagram](/GuiaParaPadres/seguridad-instagram-threads/) | [Seguridad en Snapchat](/GuiaParaPadres/seguridad-snapchat/)
   
-- **🎮 Gaming excesivo (Fortnite, Roblox, VR)**
-  → [Seguridad Fortnite](/GuiaParaPadres/seguridad-fortnite-epic/) | [Seguridad VR](/GuiaParaPadres/seguridad-vr-metaverse/)
+- **🎮 Gaming excesivo (Fortnite, Roblox, VR, Móvil)**
+  → [Seguridad Fortnite](/GuiaParaPadres/seguridad-fortnite-epic/) | [Seguridad VR](/GuiaParaPadres/seguridad-vr-metaverse/) | [Juegos Móviles](/GuiaParaPadres/seguridad-juegos-moviles/)
   
 - **💬 Mensajes inapropiados (WhatsApp, Discord)**
   → [Seguridad WhatsApp](/GuiaParaPadres/seguridad-whatsapp/) | [Seguridad Discord](/GuiaParaPadres/seguridad-discord-padres/)
   
 - **🤖 IA, Deepfakes y retos virales**
-  → [Seguridad IA y Deepfakes](/GuiaParaPadres/seguridad-ia-deepfakes/) | [Seguridad TikTok](/GuiaParaPadres/seguridad-tiktok/)
+  → [Controles en IA](/GuiaParaPadres/controles-ia/) | [Seguridad IA y Deepfakes](/GuiaParaPadres/seguridad-ia-deepfakes/) | [Seguridad TikTok](/GuiaParaPadres/seguridad-tiktok/)
 
 ### 🎯 **ADOLESCENTE (15-18 años)**
 
@@ -114,8 +114,9 @@ nav_next:
 | **Problema** | **Solución Directa** | **Recurso Completo** |
 |--------------|----------------------|----------------------|
 | **Adicción (6+ horas/día)** | [Casos: Gaming Excesivo](/GuiaParaPadres/casos-uso-especificos/#gaming-excesivo) | [Controles Consolas](/GuiaParaPadres/controles-consolas/) |
-| **Gastos no autorizados** | [Bloqueo de compras](/GuiaParaPadres/controles-consolas/#control-de-gastos-específico) | [Seguridad Fortnite](/GuiaParaPadres/seguridad-fortnite-epic/) |
-| **Roblox/Minecraft/Fortnite** | [Seguridad Padres](/GuiaParaPadres/SeguridadRobloxMinecraft_Padres/) | [Guía Fortnite](/GuiaParaPadres/seguridad-fortnite-epic/) |
+| **Gastos no autorizados y estafas** | [Bloqueo de compras](/GuiaParaPadres/controles-consolas/#control-de-gastos-específico) | [Finanzas Digitales](/GuiaParaPadres/finanzas-digitales-menores/) |
+| **Juegos móviles (Brawl Stars/Free Fire/Genshin)** | [Controles Juegos Móviles](/GuiaParaPadres/seguridad-juegos-moviles/) | [Bloqueo iOS/Android](/GuiaParaPadres/seguridad-juegos-moviles/#bloqueo-so) |
+| **Roblox/Minecraft/Fortnite** | [Roblox/Minecraft Padres](/GuiaParaPadres/SeguridadRobloxMinecraft_Padres/) \| [Versión Niños](/GuiaParaPadres/SeguridadRobloxMinecraft_Niños/) | [Guía Fortnite](/GuiaParaPadres/seguridad-fortnite-epic/) |
 | **Realidad Virtual y VR** | [Seguridad VR](/GuiaParaPadres/seguridad-vr-metaverse/) | [Guía Metaverso](/GuiaParaPadres/seguridad-vr-metaverse/) |
 | **Transmisiones y Twitch** | [Seguridad Twitch](/GuiaParaPadres/seguridad-twitch/) | [Guía Twitch](/GuiaParaPadres/seguridad-twitch/) |
 | **Configurar consolas** | [PS5/Xbox/Switch](/GuiaParaPadres/controles-consolas/) | [Todas las plataformas](/GuiaParaPadres/controles-consolas/) |
@@ -126,12 +127,13 @@ nav_next:
 
 | **Plataforma** | **Problema Común** | **Solución** |
 |----------------|-------------------|--------------|
-| **TikTok** | Contenido inapropiado/desafíos peligrosos | [Seguridad TikTok](/GuiaParaPadres/seguridad-tiktok/) |
-| **YouTube** | Videos violentos/contenido adulto | [Seguridad YouTube](/GuiaParaPadres/seguridad-youtube/) |
-| **Instagram/Threads** | Cuentas adolescentes/privacidad | [Seguridad Instagram](/GuiaParaPadres/seguridad-instagram-threads/) |
-| **Snapchat** | Mensajes efímeros/Snap Map | [Seguridad Snapchat](/GuiaParaPadres/seguridad-snapchat/) |
-| **WhatsApp** | Privacidad en grupos/desconocidos | [Seguridad WhatsApp](/GuiaParaPadres/seguridad-whatsapp/) |
-| **IA y Deepfakes** | Contenido falso/consentimiento | [Seguridad IA](/GuiaParaPadres/seguridad-ia-deepfakes/) |
+| **TikTok y CapCut** | Contenido inapropiado/desafíos peligrosos/plantillas | [Seguridad TikTok](/GuiaParaPadres/seguridad-tiktok/) \| [CapCut](/GuiaParaPadres/seguridad-tiktok/#capcut) |
+| **YouTube** | Videos violentos/Shorts/contenido adulto | [Seguridad YouTube](/GuiaParaPadres/seguridad-youtube/) |
+| **Instagram, Threads y BeReal** | Cuentas adolescentes/privacidad/ubicación | [Instagram y Threads](/GuiaParaPadres/seguridad-instagram-threads/) \| [BeReal](/GuiaParaPadres/seguridad-instagram-threads/#bereal) |
+| **Snapchat** | Mensajes efímeros/Snap Map/My AI | [Seguridad Snapchat](/GuiaParaPadres/seguridad-snapchat/) |
+| **WhatsApp y Telegram** | Privacidad en grupos/canales públicos | [Seguridad WhatsApp](/GuiaParaPadres/seguridad-whatsapp/) \| [Telegram](/GuiaParaPadres/seguridad-whatsapp/#telegram) |
+| **Discord** | Servidores públicos/mensajes directos | [Discord Padres](/GuiaParaPadres/seguridad-discord-padres/) \| [Discord Adolescentes](/GuiaParaPadres/seguridad-discord-adolescentes/) |
+| **IA, Chatbots (Character.ai) y Deepfakes** | Controles parentales / contenido falso / apego | [Controles en IA](/GuiaParaPadres/controles-ia/) \| [Seguridad IA](/GuiaParaPadres/seguridad-ia-deepfakes/) \| [IA para Tareas](/GuiaParaPadres/uso-de-ia-para-tareas/) |
 | **Todas** | Quiere redes pero es muy joven | [Preparación redes](/GuiaParaPadres/controles-adolescentes/#gestión-de-redes-sociales-por-edad) |
 
 ### 📺 **SMART TV Y STREAMING**
@@ -269,7 +271,7 @@ nav_next:
 | **Contenido sexual/violento** | [Bloqueo inmediato](/GuiaParaPadres/casos-uso-especificos/#contenido-inapropiado) | [Filtrado de contenido](/GuiaParaPadres/control-red-hogares/#servicios-dns-de-filtrado-para-familias) |
 | **Contacto con adultos desconocidos** | [Protocolo de seguridad](/GuiaParaPadres/casos-uso-especificos/#contacto-extraños) | [Seguridad en comunicaciones](/GuiaParaPadres/controles-adolescentes/#herramientas-de-monitoreo-evolutivo) |
 | **Amenazas de autolesión** | [Emergencia psicológica](#contactos-emergencia) | [Líneas de crisis](#contactos-emergencia) |
-| **Gastos no autorizados ($100+)** | [Bloqueo de compras](/GuiaParaPadres/controles-consolas/#control-de-gastos-específico) | [Control financiero](/GuiaParaPadres/controles-basicos/#financiero) |
+| **Gastos no autorizados ($100+)** | [Bloqueo de compras](/GuiaParaPadres/controles-consolas/#control-de-gastos-específico) | [Finanzas Digitales y Estafas](/GuiaParaPadres/finanzas-digitales-menores/#protocolo-cargos) |
 
 ### 🟡 **PROBLEMA URGENTE (Esta Semana)**
 
@@ -442,10 +444,15 @@ nav_next:
 
 ## 🎓 **RECURSOS DE CAPACITACIÓN**
 
-### 📚 **PARA FAMILIAS**
+### 📚 **PARA FAMILIAS Y NECESIDADES ESPECÍFICAS**
 - **[Materiales Imprimibles](/GuiaParaPadres/assets/docs/controles-parentales.pdf)** - Versión PDF para uso offline
 - **[Presentación Familiar](/GuiaParaPadres/assets/docs/controles-parentales.pptx)** - Para discusión en casa
-- **[Guía para Niños](/GuiaParaPadres/ControlesParaNinos/)** - Explicación amigable
+- **[Guía para Niños](/GuiaParaPadres/ControlesParaNinos/)** - Explicación amigable y acuerdo familiar
+- **[Espectro Autista (TEA)](/GuiaParaPadres/pantallas-autismo/)** - Uso responsable de pantallas y CAA
+- **[Tecnología y TDAH](/GuiaParaPadres/tecnologia-tdah-ninos/)** - Estrategias y límites adaptativos
+- **[Pantallas y Movimiento](/GuiaParaPadres/pantallas-y-movimiento/)** - Apps y juegos para actividad física
+- **[Prevención de Ludopatía](/GuiaParaPadres/prevencion-ludopatia-adolescentes/)** - Apuestas online, cajas de botín y señales de alerta
+- **[Estudios y Evidencia Científica](/GuiaParaPadres/estudios/)** - Investigaciones revisadas por pares sobre primera infancia
 
 ### 🏫 **PARA EDUCADORES**
 - **[Currículo por Grados](/GuiaParaPadres/guia-maestros/#integración-curricular-de-seguridad-digital)** - Integración académica
@@ -496,5 +503,5 @@ nav_next:
 
 ---
 
-*📅 Última actualización del índice: 10 de Junio de 2026*
-*🔍 Archivos indexados: 28 documentos | 900+ páginas de contenido | 5 países cubiertos*
+*📅 Última actualización del índice: 15 de Diciembre de 2026*
+*🔍 Archivos indexados: 38+ guías especializadas | 950+ páginas de contenido | 5 países cubiertos*

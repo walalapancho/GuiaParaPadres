@@ -33,10 +33,14 @@ Nuestra colección abarca desde primeros pasos con tecnología hasta navegación
 ### 🎮 **GUÍAS POR PLATAFORMA ESPECÍFICA**
 
 #### 🎯 **Gaming y Entretenimiento**
-- **[`controles-consolas.md`](./controles-consolas.md)** - Configuración completa de controles parentales en PlayStation, Xbox, Nintendo Switch, incluyendo control de gastos y monitoreo de actividad
+- **[`controles-consolas.md`](./controles-consolas.md)** - Configuración completa de controles parentales en PlayStation (PS5/PS4), Xbox, Nintendo Switch y Switch 2, incluyendo control de gastos y monitoreo de actividad
+- **[`seguridad-juegos-moviles.md`](./seguridad-juegos-moviles.md)** - Guía 2026–2027 sobre controles en juegos móviles populares (Brawl Stars, Free Fire, Genshin Impact, Clash Royale), bloqueos en iOS/Android y control de micropagos
 - **[`controles-smart-tv.md`](./controles-smart-tv.md)** - Guía exhaustiva para Smart TVs y dispositivos de streaming (Roku, Apple TV, Fire TV, Chromecast), configuración por marca, gestión de servicios como Netflix/Disney+, y estrategias de supervisión familiar
 - **[`SeguridadRobloxMinecraft_Padres.md`](./SeguridadRobloxMinecraft_Padres.md)** - Guía exhaustiva para padres sobre riesgos específicos de Roblox y Minecraft, configuraciones de seguridad paso a paso, y estrategias de supervisión
 - **[`SeguridadRobloxMinecraft_Niños.md`](./SeguridadRobloxMinecraft_Niños.md)** - Reglas de seguridad para niños en Roblox y Minecraft, explicadas de forma amigable y comprensible
+- **[`seguridad-fortnite-epic.md`](./seguridad-fortnite-epic.md)** - Cuentas limitadas para menores de 13 años, reporte de chat de voz y PIN parental para compras
+- **[`seguridad-vr-metaverse.md`](./seguridad-vr-metaverse.md)** - Supervisión parental en Meta Quest, límites de seguridad física y protección en Horizon Worlds
+- **[`seguridad-twitch.md`](./seguridad-twitch.md)** - Filtros de chat, bloqueo de susurros y gestión de donaciones y Bits
 
 #### 🌐 **Infraestructura de Red**
 - **[`control-red-hogares.md`](./control-red-hogares.md)** - Guía especializada para familias sobre controles parentales de red doméstica, configuración de routers populares (TP-Link, Netgear, ASUS), servicios DNS de filtrado, soluciones comerciales familiares, y mantenimiento simple
@@ -45,13 +49,17 @@ Nuestra colección abarca desde primeros pasos con tecnología hasta navegación
 #### 📱 **Redes Sociales y Contenido**
 - **[`consumo-activo-vs-pasivo.md`](./consumo-activo-vs-pasivo.md)** - Guía completa sobre diferencias entre consumo activo y pasivo de pantallas, recomendaciones internacionales y estrategias por edad
 - **[`pantallas-y-movimiento.md`](./pantallas-y-movimiento.md)** - Aplicaciones, juegos y contenidos que fomentan la actividad física en niños y adolescentes, desde apps móviles hasta juegos de consola
-- **[`seguridad-tiktok.md`](./seguridad-tiktok.md)** - Guía detallada sobre algoritmos de TikTok, riesgos de desafíos peligrosos, configuraciones de privacidad, y estrategias de supervisión por edad
-- **[`seguridad-youtube.md`](./seguridad-youtube.md)** - Manual completo sobre YouTube y YouTube Kids, diferencias clave, riesgos de contenido inapropiado, configuraciones avanzadas y curación de contenido
+- **[`seguridad-tiktok.md`](./seguridad-tiktok.md)** - Guía detallada sobre algoritmos de TikTok, riesgos de desafíos peligrosos, configuraciones de privacidad, CapCut y estrategias de supervisión por edad
+- **[`seguridad-youtube.md`](./seguridad-youtube.md)** - Manual completo sobre YouTube, YouTube Kids, cuentas supervisadas para adolescentes y límites de Shorts
+- **[`seguridad-instagram-threads.md`](./seguridad-instagram-threads.md)** - Cuentas para adolescentes, herramientas de supervisión de Meta y privacidad en BeReal
+- **[`seguridad-whatsapp.md`](./seguridad-whatsapp.md)** - Privacidad en grupos, controles parentales, canales y seguridad específica en Telegram
+- **[`seguridad-snapchat.md`](./seguridad-snapchat.md)** - Snap Map (Modo Fantasma), Centro para Familias y educación sobre mensajes efímeros
 - **[`seguridad-discord-padres.md`](./seguridad-discord-padres.md)** - Guía exhaustiva para padres sobre Discord: qué es, riesgos, configuraciones de seguridad y supervisión responsable
 - **[`seguridad-discord-adolescentes.md`](./seguridad-discord-adolescentes.md)** - Guía práctica para adolescentes sobre uso seguro de Discord, evitar riesgos y sacar el máximo provecho de las comunidades online
 
-#### 🎰 **Juegos de Azar y Adicciones**
+#### 🎰 **Juegos de Azar, Adicciones y Finanzas Digitales**
 - **[`prevencion-ludopatia-adolescentes.md`](./prevencion-ludopatia-adolescentes.md)** - Guía completa sobre identificación de señales de alerta, herramientas de prevención, recursos de ayuda y estrategias familiares para proteger a adolescentes de juegos de azar online y offline
+- **[`finanzas-digitales-menores.md`](./finanzas-digitales-menores.md)** - Guía 2026–2027 sobre Apple Cash Family, Google Wallet para niños, billeteras digitales juveniles en Latinoamérica y prevención de estafas online
 
 ---
 
@@ -65,9 +73,12 @@ Nuestra colección abarca desde primeros pasos con tecnología hasta navegación
 
 ### 👨‍👩‍👧‍👦 **RECURSOS FAMILIARES Y COMUNITARIOS**
 
-#### 📖 **Documentos Base**
+#### 📖 **Documentos Base y Navegación**
+- **[`INDICE-INTERACTIVO.md`](./INDICE-INTERACTIVO.md)** - Navegación rápida por urgencia, edad, plataforma y dispositivo
 - **[`Controles_Parentales.md`](./Controles_Parentales.md)** - Guía fundacional con conceptos básicos, herramientas generales, y mejores prácticas de supervisión digital
+- **[`propuesta-guia-visual-interactiva.md`](./propuesta-guia-visual-interactiva.md)** - Guía visual paso a paso para configurar iPhone/iPad (iOS 27) en 5–7 minutos
 - **[`ControlesParaNinos.md`](./ControlesParaNinos.md)** - Explicación de controles parentales dirigida directamente a niños, con lenguaje sencillo y amigable para generar comprensión y colaboración
+- **[`casos-uso-especificos.md`](./casos-uso-especificos.md)** - Situaciones reales de familias y protocolos de crisis digital
 
 #### 🎓 **Recursos Educativos**
 - **[`guia-maestros.md`](./guia-maestros.md)** - Manual completo para educadores con currícula por niveles, protocolos de crisis digital, comunicación con padres, y desarrollo de políticas escolares
@@ -84,15 +95,18 @@ Nuestra colección abarca desde primeros pasos con tecnología hasta navegación
 
 ### 📚 **REFERENCIAS Y CREDIBILIDAD ACADÉMICA**
 
-#### 🌟 **Fuentes Oficiales**
+#### 🌟 **Evidencia y Fuentes Oficiales**
+- **[`estudios.md`](./estudios.md)** - Compilación de estudios científicos y recomendaciones de organismos internacionales de salud
 - **[`fuentes-referencias.md`](./fuentes-referencias.md)** - Biblioteca completa de más de 100 fuentes y referencias externas de entidades reconocidas internacionalmente, organizaciones gubernamentales por país, servicios técnicos especializados, recursos académicos, y marcos regulatorios que respaldan todas las recomendaciones de esta colección
 
 ---
 
 ### 🤖 **RECURSOS DE INTELIGENCIA ARTIFICIAL**
 
-#### 📚 **Apoyo Educativo**
-- **[`uso-de-ia-para-tareas.md`](./uso-de-ia-para-tareas.md)** - Guía completa para padres sobre cómo usar herramientas de IA gratuitas (ChatGPT, Claude, Copilot) para entender y explicar tareas escolares a los hijos, incluyendo mejores prácticas, ejemplos prácticos, plan de acción semanal y superación de obstáculos comunes
+#### 📚 **Apoyo Educativo y Controles Parentales**
+- **[`controles-ia.md`](./controles-ia.md)** - Guía 2026–2027 de controles parentales en ChatGPT for Teens (Modo Estudio y Horas de Silencio), Google Gemini (Family Link), Apple Intelligence, Claude (18+) y Character.ai
+- **[`uso-de-ia-para-tareas.md`](./uso-de-ia-para-tareas.md)** - Guía completa para padres sobre cómo usar herramientas de IA gratuitas (ChatGPT, Gemini, Copilot) para entender y explicar tareas escolares a los hijos, incluyendo mejores prácticas, ejemplos prácticos, plan de acción semanal y superación de obstáculos comunes
+- **[`seguridad-ia-deepfakes.md`](./seguridad-ia-deepfakes.md)** - Guía sobre detección de contenido generado por IA, deepfakes no consensuados, consentimiento digital y chatbots conversacionales
 
 ---
 
@@ -198,10 +212,10 @@ Los recursos están adaptados para uso inmediato en estos países con números d
 - **Anualmente:** Revisión completa basada en investigación y feedback de usuarios
 
 ### **🌱 Contenido Planeado:**
-- Guías específicas para Discord, Instagram, Snapchat
-- Recursos para necesidades especiales (autismo, ADHD)
+- Guías para plataformas emergentes y comunidades (X, Reddit, Bluesky, Steam)
+- Ampliación de líneas de ayuda y recursos legales para el resto de Latinoamérica y España
 - Materiales en otros idiomas (inglés, portugués)
-- Versiones interactivas y cursos online
+- Capturas visuales actualizadas para las guías paso a paso
 
 ---
 
@@ -318,6 +332,6 @@ Los usuarios son responsables de:
 
 ---
 
-*📅 Última actualización: 10 de Junio de 2026*  
+*📅 Última actualización: 15 de Diciembre de 2026*  
 *🌍 Disponible para: Chile, Perú, Colombia, México, Argentina*  
-*📚 28+ documentos especializados | 🎯 Cobertura 0-18 años | 🛡️ +900 páginas de recursos*
+*📚 38+ guías especializadas | 🎯 Cobertura 0-18 años | 🛡️ +950 páginas de recursos*

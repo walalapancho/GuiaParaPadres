@@ -3,6 +3,7 @@ layout: default
 title: "Taller Familiar de Seguridad Digital"
 description: "Guía paso a paso para facilitar talleres de seguridad digital familiar con actividades por edad y dinámicas familiares"
 permalink: /taller-familiar/
+toc: true
 nav_previous:
   title: "Guía para Maestros"
   url: "/guia-maestros/"

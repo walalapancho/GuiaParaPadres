@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="title-capas desc-capas">
+  <title id="title-capas">Modelo de Protección en 3 Capas para Plataformas Digitales</title>
+  <desc id="desc-capas">Tres capas complementarias: Red WiFi y DNS, Sistema Operativo (iOS 27 / Android 17), y Controles Nativos de la Plataforma.</desc>
+  <rect width="800" height="300" rx="14" fill="#181b1e" stroke="#2f3640" stroke-width="2"/>
+  <text x="400" y="36" text-anchor="middle" fill="#f8fafc" font-family="Inter, -apple-system, sans-serif" font-size="17" font-weight="700">Modelo de Protección en 3 Capas (Gaming, Streaming, VR y Redes)</text>
+
+  <!-- Layer 1 -->
+  <rect x="45" y="62" width="710" height="64" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="70" y="88" fill="#38bdf8" font-family="Inter, sans-serif" font-size="14" font-weight="700">Capa 1 — Red Doméstica (Router y DNS Familiar)</text>
+  <text x="70" y="110" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">Filtra sitios de riesgo, bloquea apuestas/contenido adulto y controla horarios en todos los equipos del hogar.</text>
+
+  <!-- Layer 2 -->
+  <rect x="45" y="140" width="710" height="64" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="70" y="166" fill="#10b981" font-family="Inter, sans-serif" font-size="14" font-weight="700">Capa 2 — Dispositivo y Tienda (iOS 27 / Android 17 / Consolas)</text>
+  <text x="70" y="188" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">Límites de tiempo, horarios nocturnos, aprobación de descargas y bloqueo de compras dentro de apps (IAP).</text>
+
+  <!-- Layer 3 -->
+  <rect x="45" y="218" width="710" height="64" rx="10" fill="#1e293b" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="70" y="244" fill="#a855f7" font-family="Inter, sans-serif" font-size="14" font-weight="700">Capa 3 — Plataforma (Family Center / PIN Parental / AutoMod)</text>
+  <text x="70" y="266" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">Privacidad del perfil, filtro de chat de voz/texto, clasificación por edad (ESRB/IARC) y reporte de usuarios.</text>
+</svg>

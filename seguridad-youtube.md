@@ -1,8 +1,9 @@
 ---
 layout: default
 title: "Guía de Seguridad en YouTube"
-description: "Manual completo sobre YouTube y YouTube Kids, diferencias clave, riesgos y configuraciones avanzadas de contenido"
+description: "Manual completo 2026-2027 sobre YouTube, YouTube Kids, cuentas supervisadas para adolescentes, límites de YouTube Shorts y configuraciones avanzadas"
 permalink: /seguridad-youtube/
+toc: true
 ---
 
 # 📺 Guía Completa de Seguridad en YouTube para Padres
@@ -234,10 +235,21 @@ CONTROLES DISPONIBLES:
 • Filtros de contenido por edad
 
 LIMITACIONES:
-• Solo funciona hasta los 13 años automáticamente
+• Las restricciones estrictas de contenido (Explorar / Explorar más) aplican hasta los 13 años; para 13-17 años se utiliza la Supervisión para Adolescentes descrita abajo
 • Requiere cooperación activa del menor
-• No controla contenido específico visto
+• No controla video a video sin listas aprobadas
 ```
+
+#### **🆕 Cuentas Supervisadas para Adolescentes (13+) y Control de YouTube Shorts (Actualizado 2026–2027):** {#supervision-adolescentes-youtube}
+
+A través de **Google Family Center / Family Link**, los padres y sus hijos adolescentes (13–17 años) pueden vincular sus cuentas por acuerdo mutuo sin invadir la privacidad de cada búsqueda:
+
+- **Límite diario de YouTube Shorts (incluyendo Límite Cero):** Los padres pueden fijar un tope diario exclusivo para el feed de *Shorts* —e incluso ajustarlo a **0 minutos** durante días escolares o época de exámenes—, permitiendo que el adolescente siga viendo videos largos educativos o tutoriales sin quedar atrapado en el scroll infinito.
+- **Recordatorios personalizados de hora de dormir y pausas (*Take a Break*):** Configura alertas fijas nocturnas y pausas por intervalo para proteger el sueño.
+- **Visibilidad de actividad de canal:** El panel familiar muestra información de actividad del canal (videos subidos, suscripciones y patrones generales) para abrir conversación sin vigilancia encubierta.
+- **Protecciones automáticas para menores:** Las cuentas detectadas como de menores desactivan por defecto los anuncios personalizados y la reproducción automática (*Autoplay*), y bloquean el contenido con restricción de edad.
+
+**Cómo activarlo:** En **Google Family Link** o **Centro Familiar (Family Center)**, selecciona **Supervisión de YouTube > Invitar a adolescente** y confirma la vinculación desde la cuenta del menor.
 
 #### **Configuraciones de Historia y Privacidad:**
 
@@ -1056,5 +1068,6 @@ PARA ADOLESCENTES 13+:
 
 ---
 
-*Documento creado como parte de la Guía para Padres: Controles Parentales*
-*Para guías complementarias, consulta "SeguridadTikTok.md" y otros documentos de esta colección* 
+*Documento creado como parte de la Guía para Padres: Controles Parentales*  
+**📅 Última actualización:** 15 de Diciembre de 2026  
+**🔗 Consulta también:** [Seguridad en TikTok]({{ site.baseurl }}/seguridad-tiktok/) | [Controles en Smart TV]({{ site.baseurl }}/controles-smart-tv/) | [Consumo Activo vs. Pasivo]({{ site.baseurl }}/consumo-activo-vs-pasivo/) 

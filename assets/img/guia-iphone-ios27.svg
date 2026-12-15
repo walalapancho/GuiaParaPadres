@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" role="img" aria-labelledby="title-ios desc-ios">
+  <title id="title-ios">Arquitectura de Controles Parentales en iPhone (iOS 27)</title>
+  <desc id="desc-ios">Diagrama de 6 pasos para configurar En Familia, Tiempo en Pantalla, Horarios, Cupos de Tiempo, Restricciones y Código PIN en iOS 27.</desc>
+  <rect width="820" height="380" rx="14" fill="#181b1e" stroke="#2f3640" stroke-width="2"/>
+  <text x="410" y="38" text-anchor="middle" fill="#e2e8f0" font-family="Inter, -apple-system, sans-serif" font-size="18" font-weight="700">Flujo Rápido de Configuración en iPhone (iOS 27)</text>
+  <text x="410" y="58" text-anchor="middle" fill="#94a3b8" font-family="Inter, -apple-system, sans-serif" font-size="12">Ajustes &gt; En Familia / Tiempo en Pantalla — Tiempo estimado: 5 a 7 minutos</text>
+
+  <!-- Step 1 -->
+  <rect x="30" y="84" width="235" height="118" rx="10" fill="#1f252b" stroke="#3b82f6" stroke-width="1.5"/>
+  <circle cx="54" cy="108" r="13" fill="#3b82f6"/><text x="54" y="113" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="12" font-weight="700">1</text>
+  <text x="76" y="113" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700">Cuenta Infantil</text>
+  <text x="44" y="138" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• En Familia &gt; Crear cuenta</text>
+  <text x="44" y="157" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Asistente "Empezar enfocado"</text>
+  <text x="44" y="176" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Activar "Solicitar compra"</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M270 143 L290 143" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="292" y="84" width="235" height="118" rx="10" fill="#1f252b" stroke="#10b981" stroke-width="1.5"/>
+  <circle cx="316" cy="108" r="13" fill="#10b981"/><text x="316" y="113" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="12" font-weight="700">2</text>
+  <text x="338" y="113" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700">Cupos y Horarios</text>
+  <text x="306" y="138" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Cupos por categoría (Juegos)</text>
+  <text x="306" y="157" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Bloques: Escuela / Tarde / Noche</text>
+  <text x="306" y="176" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Acciones rápidas en 1 toque</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M532 143 L552 143" stroke="#64748b" stroke-width="2"/>
+
+  <!-- Step 3 -->
+  <rect x="554" y="84" width="236" height="118" rx="10" fill="#1f252b" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="578" cy="108" r="13" fill="#f59e0b"/><text x="578" y="113" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="12" font-weight="700">3</text>
+  <text x="600" y="113" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700">Web y Contactos</text>
+  <text x="568" y="138" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Safari: "Pedir para navegar"</text>
+  <text x="568" y="157" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Aprobar contactos nuevos</text>
+  <text x="568" y="176" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Seguridad en comunicación ON</text>
+
+  <!-- Step 4 -->
+  <rect x="30" y="228" width="235" height="118" rx="10" fill="#1f252b" stroke="#a855f7" stroke-width="1.5"/>
+  <circle cx="54" cy="252" r="13" fill="#a855f7"/><text x="54" y="257" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="12" font-weight="700">4</text>
+  <text x="76" y="257" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700">Compras y Apps</text>
+  <text x="44" y="282" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Compras in-app: No permitir</text>
+  <text x="44" y="301" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Clasificación por edad (9+/12+)</text>
+  <text x="44" y="320" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Bloquear eliminación de apps</text>
+
+  <!-- Step 5 -->
+  <rect x="292" y="228" width="235" height="118" rx="10" fill="#1f252b" stroke="#ec4899" stroke-width="1.5"/>
+  <circle cx="316" cy="252" r="13" fill="#ec4899"/><text x="316" y="257" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="12" font-weight="700">5</text>
+  <text x="338" y="257" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700">IA y Seguridad Visual</text>
+  <text x="306" y="282" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Inteligencia y Siri según edad</text>
+  <text x="306" y="301" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Difuminado desnudos y violencia</text>
+  <text x="306" y="320" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Distancia de pantalla activa</text>
+
+  <!-- Step 6 -->
+  <rect x="554" y="228" width="236" height="118" rx="10" fill="#1f252b" stroke="#ef4444" stroke-width="1.5"/>
+  <circle cx="578" cy="252" r="13" fill="#ef4444"/><text x="578" y="257" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="12" font-weight="700">6</text>
+  <text x="600" y="257" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700">Blindaje del Código</text>
+  <text x="568" y="282" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• PIN exclusivo de Tiempo Pantalla</text>
+  <text x="568" y="301" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Alertas si se ingresa el código</text>
+  <text x="568" y="320" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">• Todos los dispositivos en OS 27</text>
+</svg>

@@ -63,7 +63,7 @@ jobs:
               outdated_patterns = [
                   r'iOS\s+(\d+)',  # iOS version references
                   r'Android\s+(\d+)',  # Android version references
-                  r'2022|2023',  # Specific year references that might be outdated
+                  r'2022|2023|2024',  # Specific year references that might be outdated
                   r'última\s+actualización:\s*(\w+\s+\d{4})',  # Last update references
               ]
 
@@ -79,8 +79,10 @@ jobs:
           all_broken_links = {}
           all_warnings = {}
 
+          EXCLUDED_PREFIXES = ('.github', 'registro de cambios', '_posts', 'menu', 'theme')
+
           for md_file in glob.glob('**/*.md', recursive=True):
-              if '.github' in md_file:
+              if any(md_file.startswith(prefix) for prefix in EXCLUDED_PREFIXES):
                   continue
 
               print(f"Checking {md_file}...")
@@ -148,8 +150,10 @@ jobs:
 
           outdated_configs = {}
 
+          EXCLUDED_PREFIXES = ('.github', 'registro de cambios', '_posts', 'menu', 'theme')
+
           for md_file in glob.glob('**/*.md', recursive=True):
-              if '.github' in md_file:
+              if any(md_file.startswith(prefix) for prefix in EXCLUDED_PREFIXES):
                   continue
 
               with open(md_file, 'r', encoding='utf-8') as f:
@@ -209,8 +213,10 @@ jobs:
               'general': ['controles', 'seguridad']
           }
 
+          EXCLUDED_PREFIXES = ('.github', 'registro de cambios', '_posts', 'menu', 'theme')
+
           for md_file in glob.glob('**/*.md', recursive=True):
-              if '.github' in md_file:
+              if any(md_file.startswith(prefix) for prefix in EXCLUDED_PREFIXES):
                   continue
 
               # Get file stats

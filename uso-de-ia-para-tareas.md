@@ -15,20 +15,24 @@ La Inteligencia Artificial (IA) es como un asistente muy inteligente que puede e
 
 ## Herramientas Gratuitas Recomendadas
 
-### 1. ChatGPT (Recomendado)
-- **Cómo acceder:** Ir a chat.openai.com desde cualquier navegador
+### 1. ChatGPT (Recomendado — incluye *Modo Estudio*)
+- **Cómo acceder:** Ir a chat.openai.com o app oficial
 - **Costo:** Gratis (versión básica)
-- **Qué necesitas:** Solo una cuenta de correo electrónico
+- **Ventaja 2026–2027:** Si tu hijo tiene entre 13 y 17 años, puedes vincular su cuenta bajo **ChatGPT for Teens** y activar el **Modo Estudio (*Study Mode*)**, que entrega pistas y preguntas paso a paso en lugar de dar la respuesta directa (ver [Controles Parentales en IA]({{ site.baseurl }}/controles-ia/)).
 
-### 2. Claude (Alternativa)
-- **Cómo acceder:** Ir a claude.ai
+### 2. Google Gemini (Integrado con Family Link)
+- **Cómo acceder:** Ir a gemini.google.com o app oficial
 - **Costo:** Gratis
-- **Ventaja:** Muy bueno para explicar paso a paso
+- **Ventaja:** Para menores de 13 años con cuenta supervisada en **Google Family Link**, los padres pueden activar o desactivar Gemini directamente desde su teléfono.
 
 ### 3. Copilot de Microsoft
 - **Cómo acceder:** Ir a copilot.microsoft.com
 - **Costo:** Gratis
-- **Ventaja:** Integrado con búsquedas de internet
+- **Ventaja:** Integrado con búsquedas de internet y compatible con el filtrado de Microsoft Family Safety.
+
+### 4. Claude (Solo para uso del padre/adulto, 18+)
+- **Cómo acceder:** Ir a claude.ai
+- **Nota importante:** Anthropic establece una edad mínima de **18 años** para Claude y no ofrece cuentas juveniles ni controles parentales; úsalo tú como adulto para entender la materia antes de explicarla.
 
 ## Cómo Crear una Cuenta (Paso a Paso)
 
@@ -189,3 +193,8 @@ Esto es una herramienta para:
 - **Hijos mayores o vecinos:** Para ayuda técnica básica
 
 **Recuerda: No hay preguntas tontas. La IA está ahí para ayudar, úsala sin miedo.**
+
+---
+
+**📅 Última actualización:** 15 de Diciembre de 2026  
+**🔗 Consulta también:** [Controles Parentales en IA]({{ site.baseurl }}/controles-ia/) | [Seguridad ante IA y Deepfakes]({{ site.baseurl }}/seguridad-ia-deepfakes/)

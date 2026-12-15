@@ -1,13 +1,12 @@
 import os
 import re
 
+EXCLUDED_DIRS = {'_site', 'registro de cambios', '_posts', 'menu', 'theme'}
+
 def get_markdown_files(root_dir):
     md_files = []
     for root, dirs, files in os.walk(root_dir):
-        if '_site' in dirs:
-            dirs.remove('_site')
-        if 'registro de cambios' in dirs:
-            dirs.remove('registro de cambios')
+        dirs[:] = [d for d in dirs if d not in EXCLUDED_DIRS]
         for file in files:
             if file.endswith('.md'):
                 md_files.append(os.path.join(root, file))
@@ -16,10 +15,7 @@ def get_markdown_files(root_dir):
 def get_all_files(root_dir):
     all_files = {}
     for root, dirs, files in os.walk(root_dir):
-        if '_site' in dirs:
-            dirs.remove('_site')
-        if 'registro de cambios' in dirs:
-            dirs.remove('registro de cambios')
+        dirs[:] = [d for d in dirs if d not in EXCLUDED_DIRS]
         for file in files:
             full_path = os.path.join(root, file)
             rel_path = os.path.relpath(full_path, root_dir)

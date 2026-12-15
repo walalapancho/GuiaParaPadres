@@ -2,48 +2,43 @@
   "name": "Biblioteca de Seguridad Digital Familiar",
   "short_name": "Seguridad Digital",
   "description": "Recursos integrales para crear entornos digitales seguros para niños y adolescentes",
-  "start_url": "/",
+  "start_url": "/GuiaParaPadres/",
   "display": "standalone",
-  "background_color": "#f8fafc",
-  "theme_color": "#2563eb",
+  "background_color": "#1e2122",
+  "theme_color": "#1e2122",
   "orientation": "portrait-primary",
-  "scope": "/",
+  "scope": "/GuiaParaPadres/",
   "lang": "es",
   "dir": "ltr",
   "categories": ["education", "family", "security"],
-  
   "shortcuts": [
     {
       "name": "Índice Interactivo",
       "short_name": "Índice",
       "description": "Navegar por todos los recursos disponibles",
-      "url": "/INDICE-INTERACTIVO",
-      
+      "url": "/GuiaParaPadres/indice/"
     },
     {
       "name": "Emergencias Digitales",
       "short_name": "Emergencias",
       "description": "Protocolos de crisis y contactos de emergencia",
-      "url": "/casos-uso-especificos",
-      
+      "url": "/GuiaParaPadres/casos-uso-especificos/"
     },
     {
       "name": "Guía para Maestros",
       "short_name": "Maestros",
       "description": "Recursos para educadores",
-      "url": "/GuiaParaMaestros",
-      
+      "url": "/GuiaParaPadres/guia-maestros/"
     },
     {
       "name": "Controles Parentales",
       "short_name": "Controles",
       "description": "Configuración básica de controles parentales",
-      "url": "/controles-basicos",
-      
+      "url": "/GuiaParaPadres/controles-basicos/"
     }
   ],
   "share_target": {
-    "action": "/",
+    "action": "/GuiaParaPadres/",
     "method": "GET",
     "params": {
       "title": "title",
@@ -54,7 +49,7 @@
   "related_applications": [
     {
       "platform": "web",
-      "url": "https://walalapancho.github.io/ControlesParentales/"
+      "url": "https://walalapancho.github.io/GuiaParaPadres/"
     }
   ],
   "prefer_related_applications": false,

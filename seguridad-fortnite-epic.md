@@ -1,61 +1,96 @@
 ---
 layout: default
 title: "Guía de Seguridad en Fortnite y Epic Games"
-description: "Cuentas limitadas para menores de 13 años, reporte de chat de voz y PIN parental para compras"
+description: "Guía 2026-2027 sobre cuentas limitadas, límites de tiempo (Juego vs. Creación), PIN parental de gastos, chat de voz y clasificación de islas en Fortnite"
 permalink: /seguridad-fortnite-epic/
+toc: true
 ---
 
 # 🎮 Guía de Seguridad en Fortnite y Epic Games para Padres
 
-## Introducción: El Fenómeno Fortnite 🌟
+## Introducción: Mucho Más que un Battle Royale 🌟
 
-Fortnite no es solo un juego de "Battle Royale"; es un ecosistema social masivo. Epic Games ha introducido herramientas robustas para proteger a los jugadores más jóvenes, pero requieren configuración activa.
+**Fortnite** dejó de ser un único juego de disparos: hoy es un ecosistema con miles de islas creadas por usuarios (UEFN), además de *LEGO Fortnite*, *Rocket Racing* y *Fortnite Festival*. Por eso, la seguridad no depende solo de bloquear un título, sino de configurar la **Cuenta de Epic Games** del menor.
 
----
-
-## 🛡️ Cuentas Limitadas (Cabined Accounts)
-
-Para jugadores menores de 13 años (o la edad de consentimiento digital de su país):
-- **Registro Automático:** Al introducir la edad real, la cuenta se convierte automáticamente en una "cuenta limitada".
-- **Restricciones:** No pueden usar el chat de voz, chat de texto, ni comprar objetos con dinero real sin el consentimiento de los padres por correo electrónico.
-- **Transición:** Una vez que el padre da su permiso, se pueden habilitar estas funciones gradualmente.
+![Modelo de protección en 3 capas]({{ site.baseurl }}/assets/img/arquitectura-seguridad-gaming.svg)
 
 ---
 
-## 🔧 Controles Parentales de Epic Games
+## 🛡️ 1. Cuentas Limitadas (*Cabined Accounts*) {#cuentas-limitadas}
 
-Se accede desde el menú principal de Fortnite o el sitio web de Epic Games mediante un **PIN parental de 6 dígitos**.
+Cuando un jugador menor de 13 años (o menor a la edad de consentimiento digital de su país) inicia sesión en *Fortnite*, *Rocket League* o *Fall Guys*, Epic Games crea automáticamente una **Cuenta Limitada (*Cabined Account*)**:
 
-### **💰 PIN para Gastos (Compras)**
-Uno de los mayores dolores de cabeza para los padres son los cargos no autorizados de PaVos (V-Bucks).
-- Activa la opción **"Requerir un PIN para realizar compras con dinero real"**. Esto bloquea cualquier transacción en la tienda del juego sin el código secreto del padre.
-
-### **🎙️ Reporte y Monitoreo de Chat de Voz**
-- **Reporte de Voz:** Epic ahora permite reportar audio abusivo. Si el chat de voz está activo, el sistema graba breves fragmentos locales (en el dispositivo) para ser enviados como prueba en caso de reporte por toxicidad o acoso.
-- **Configuraciones de Chat:** Recomendamos configurar el chat de voz en **"Solo amigos"** o **"Nadie"** para menores de 12 años.
-
-
-### **👁️ Filtro de Lenguaje Inapropiado**
-- Activa el filtro para que las palabras malsonantes en el chat de texto aparezcan como símbolos (ej. `****`).
-
-### **🏷️ Clasificación de Mapas y Experiencias (ESRB / IARC)**
-Fortnite ya no es solo Battle Royale; incluye miles de islas creadas por usuarios y juegos diferentes (como LEGO Fortnite, Rocket Racing, Fortnite Festival).
-- **Límite de Clasificación de Edad:** En el panel de control parental de Epic Games, puedes establecer una clasificación de edad máxima para los mapas (por ejemplo, **Teen (T)** o **Everyone 10+ (E10+)**).
-- **Desbloqueo con PIN:** Si tu hijo intenta acceder a una isla con una clasificación superior a la permitida, el juego solicitará el PIN parental de 6 dígitos para autorizar el acceso de forma temporal o permanente.
+- **Qué puede hacer:** Jugar con normalidad y usar los cosméticos o progreso que ya tenía.
+- **Qué queda bloqueado hasta recibir permiso parental por correo:**
+  - Chat de voz y chat de texto con otros jugadores.
+  - Compras con dinero real o recarga de PaVos (*V-Bucks*).
+  - Descarga de juegos no gratuitos o no propios en Epic Games Store.
+  - Recomendaciones personalizadas y vinculación con ciertos servicios externos.
+- **Cómo aprobar y ajustar:** El menor ingresa el correo de su padre/tutor; tú recibes un enlace para verificar tu identidad adulta y configurar el **PIN parental de 6 dígitos**.
 
 ---
 
-## 📊 Seguimiento de Tiempo de Juego
-Epic Games envía un **Reporte Semanal de Tiempo de Juego** al correo electrónico vinculado a la cuenta del menor, detallando cuántas horas se jugaron cada día de la semana.
+## ⏰ 2. Límites de Tiempo y Ventanas Horarias {#limites-tiempo}
+
+Desde el **Portal de Cuentas de Epic Games** o dentro del menú **Controles Parentales** de Fortnite, puedes gestionar el tiempo diario con precisión:
+
+- **Límite diario total y seguimiento multidispositivo:** El tiempo se sincroniza entre consola, PC y móvil vinculados a la misma cuenta Epic (y se pausa automáticamente si el juego entra en reposo).
+- **Tiempo de Juego vs. Tiempo de Creación (*Play Time vs. Create Time*):** Puedes definir topes separados para partidas estándar y para construcción creativa en islas/UEFN.
+- **Ventanas horarias permitidas:** Por ejemplo, habilitar el acceso únicamente entre `16:00` y `20:00`.
+- **Alertas y "Pedir más tiempo":** El jugador ve un aviso cuando le quedan **30 minutos**. Al agotarse el cupo, puede enviar una solicitud al correo del padre para aprobar tiempo extra (o tú puedes añadirlo con tu PIN de 6 dígitos).
 
 ---
 
-## ⚠️ Consejos Clave para Padres
-- **No uses la misma contraseña:** Asegúrate de que la cuenta de Epic tenga una contraseña única y el PIN sea diferente a otros códigos de casa.
-- **Cuidado con los "Free V-Bucks":** Educa a tu hijo sobre estafas externas que prometen monedas gratis a cambio de datos personales.
-- **Reporta y Bloquea:** Asegúrate de que tu hijo sepa cómo silenciar o reportar a un jugador tóxico durante la partida.
+## 🔧 3. Controles Críticos Dentro de Fortnite {#controles-epic}
+
+Configúralos desde **Menú principal > Controles parentales** (protegido por tu **PIN de 6 dígitos**):
+
+### 💰 PIN para Compras y Gastos
+- Activa **Requerir un PIN para realizar compras con dinero real**.
+- Combínalo con el bloqueo de compras en la consola o tienda móvil (ver [Controles en Consolas]({{ site.baseurl }}/controles-consolas/) y [Seguridad en Juegos Móviles]({{ site.baseurl }}/seguridad-juegos-moviles/)).
+
+### 🎙️ Chat de Voz, Texto y Reporte de Audio
+- **Chat de voz:** Configúralo en **"Solo amigos"** (recomendado 10–13 años) o **"Nadie"** (<10 años).
+- **Reporte de voz:** Cuando el chat está activo, Fortnite graba localmente los últimos minutos de audio para adjuntar evidencia si alguien reporta acoso o toxicidad.
+- **Filtro de lenguaje:** Activa el filtro para censurar groserías en el chat de texto (`****`).
+
+### 🏷️ Clasificación de Islas y Experiencias (ESRB / IARC)
+- Dentro de Fortnite conviven islas familiares (`E` / `E10+`) e islas de terror o combate intenso (`T` / Adolescentes).
+- En los controles parentales de Epic, fija la **clasificación máxima permitida** (ej. `Everyone 10+` o `Teen`). Cualquier isla superior pedirá tu PIN de 6 dígitos para desbloquearse.
+
+### 🔒 Privacidad Social y Solicitudes
+- Activa **Requerir PIN para añadir amigos** en Epic Games.
+- Configura la visibilidad del grupo (*Party*) en **Solo invitación** o **Solo amigos** para evitar que desconocidos entren a la sala.
 
 ---
 
-**📅 Última actualización:** 17 de Marzo de 2026  
-**🔗 Consulta también:** [Controles en Consolas]({{ site.baseurl }}/controles-consolas/) | [Seguridad en Roblox]({{ site.baseurl }}/SeguridadRobloxMinecraft_Padres/)
+## 📋 Configuración Recomendada por Edad {#tabla-edades}
+
+| Edad | Clasificación máx. de islas | Chat de voz | Compras | Tiempo diario sugerido |
+|---|---|---|---|---|
+| **7–9 años** | `E` / `E10+` | Desactivado (`Nadie`) | Bloqueadas (`$0`) | 45–60 min |
+| **10–12 años** | `E10+` (revisar `T`) | Solo amigos aprobados | PIN + aprobación adulta | 60–90 min |
+| **13–17 años** | `T` (Teen) | Amigos / equipo con reporte | Presupuesto mensual definido | 1.5–2 h (con ventana nocturna) |
+
+---
+
+## ⚠️ Estafas Comunes y Consejos Prácticos {#consejos}
+
+- **Falsos "PaVos Gratis":** Explica a tu hijo que no existe ningún generador legítimo de PaVos; cualquier web o video que pida su usuario, contraseña o código 2FA busca robar la cuenta.
+- **Activa 2FA en la cuenta Epic:** Usa autenticación por app o correo para impedir robos de cuenta y cosméticos.
+- **PIN distinto a otros códigos:** No reutilices el PIN del teléfono, tarjeta o bloqueo de pantalla.
+
+---
+
+## ✅ Checklist Rápido (5 Minutos) {#checklist}
+
+- [ ] Cuenta infantil configurada con edad real (*Cabined Account* / supervisión activa).
+- [ ] **PIN parental de 6 dígitos** establecido y guardado en un lugar seguro.
+- [ ] **PIN obligatorio para compras** activado + tarjeta eliminada de consola/tienda.
+- [ ] **Chat de voz** limitado a **Solo amigos** o **Nadie**.
+- [ ] **Clasificación máxima de islas** ajustada a la edad + **Límite de tiempo diario** activo.
+
+---
+
+**📅 Última actualización:** 15 de Diciembre de 2026  
+**🔗 Consulta también:** [Controles en Consolas]({{ site.baseurl }}/controles-consolas/) | [Finanzas Digitales y Menores]({{ site.baseurl }}/finanzas-digitales-menores/) | [Seguridad en Roblox y Minecraft]({{ site.baseurl }}/SeguridadRobloxMinecraft_Padres/)

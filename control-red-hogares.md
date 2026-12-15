@@ -3,6 +3,7 @@ layout: default
 title: "Control de Red para Hogares"
 description: "Guía especializada para controles parentales de red doméstica, configuración de routers populares y servicios DNS de filtrado"
 permalink: /control-red-hogares/
+toc: true
 ---
 
 # 🏠 Controles Parentales de Red para Hogares: Guía Familiar

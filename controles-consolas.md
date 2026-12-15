@@ -1,8 +1,9 @@
 ---
 layout: default
 title: "Controles Parentales para Consolas"
-description: "Configuración completa de controles parentales en PlayStation, Xbox, Nintendo Switch, incluyendo control de gastos y monitoreo"
+description: "Configuración completa de controles parentales en PlayStation (PS5/PS4), Xbox y Nintendo Switch / Switch 2, incluyendo control de gastos y monitoreo"
 permalink: /controles-consolas/
+toc: true
 ---
 
 # 🎮 Guía de Controles Parentales para Consolas de Videojuegos
@@ -57,13 +58,13 @@ Antes de configurar cualquier consola:
 
 ### 🛡️ Configuraciones Detalladas de Seguridad
 
-#### **Control de Tiempo de Juego**
-1. **PlayStation App** → **Gestión familiar**
-2. Selecciona **Tiempo de juego**
-3. Configura:
-   - **Días escolares**: 1-2 horas máximo
-   - **Fines de semana**: 2-3 horas máximo
-   - **Hora de dormir**: Bloqueo automático después de cierta hora
+#### **Control de Tiempo de Juego (PlayStation Family App)**
+Sony lanzó la aplicación dedicada **PlayStation Family** (iOS/Android) para centralizar la gestión de cuentas infantiles en PS5 y PS4:
+1. Descarga **PlayStation Family** e inicia sesión con la cuenta de administrador familiar.
+2. En **Tiempo de juego**, configura límites diarios para días escolares y fines de semana, además de hora de dormir.
+3. **Solicitudes de tiempo extra:** Si el límite se agota, tu hijo puede pedir tiempo adicional desde la consola y tú lo apruebas o rechazas desde la notificación en tu teléfono.
+4. **Actividad en vivo:** Consulta resúmenes diarios/semanales y qué juego está usando en ese momento.
+5. **Código de restricción de consola:** Configura un PIN separado en la PS5 para evitar que creen cuentas de invitado sin límites.
 
 #### **Restricciones de Comunicación**
 - **Chat de voz**: Solo con amigos aprobados
@@ -86,15 +87,22 @@ Antes de configurar cualquier consola:
 
 ---
 
-## 🎯 Nintendo Switch
+## 🎯 Nintendo Switch y Nintendo Switch 2 {#nintendo-switch}
 
 ### Aplicación Nintendo Switch Parental Controls
 
+La app gratuita **Nintendo Switch Parental Controls** (iOS/Android) gestiona tanto la **Nintendo Switch original** como **Nintendo Switch 2** (permite que hasta dos adultos supervisen hasta 8 consolas en el grupo familiar).
+
 #### **Instalación y Configuración**
-1. **Descarga** la app "Nintendo Switch Parental Controls" en tu smartphone
-2. **Crea una cuenta Nintendo** si no tienes una
-3. **Vincula la consola** usando el código que aparece en pantalla
-4. **Configura el PIN** que solo tú conoces
+1. **Descarga** la app "Nintendo Switch Parental Controls" en tu smartphone e inicia sesión con una cuenta Nintendo de adulto (18+).
+2. En la consola, ve a **Menú HOME > Configuración de la consola > Control parental > Configurar control parental**.
+3. Selecciona **"Ya tengo la aplicación"** e ingresa el **código de registro de 6 dígitos** que aparece en tu teléfono.
+4. Define si al cumplirse el límite diario la consola solo avisa o **suspende el software automáticamente**.
+
+#### **Novedad en Nintendo Switch 2: Control de GameChat**
+Nintendo Switch 2 incorpora **GameChat** (chat de voz para hasta 12 amigos y video/pantalla compartida para hasta 4 amigos con cámara compatible). Desde la app parental:
+- **Aprobación explícita de amigos:** Tu hijo solo podrá usar GameChat con los amigos que tú hayas autorizado desde la app.
+- **Permisos de cámara/video:** Puedes bloquear completamente las funciones de video mientras permites solo audio o juego sin chat.
 
 ### 🔧 Configuraciones Principales
 
@@ -224,18 +232,18 @@ Antes de configurar cualquier consola:
 
 ## 📱 Aplicaciones Complementarias para Padres
 
-### **PlayStation App**
-- **Funciones**: Gestión familiar, control remoto, mensajería
+### **PlayStation Family App**
+- **Funciones**: Onboarding guiado infantil, reportes diarios/semanales, aprobación de tiempo extra, límites de gasto en PS Store
 - **Disponible**: iOS/Android
 - **Costo**: Gratuito
 
 ### **Xbox Family Settings**
-- **Funciones**: Tiempo de pantalla, filtros de contenido, informes de actividad
+- **Funciones**: Tiempo de pantalla sincronizado entre **Xbox (One, Series X|S) y PC con Windows**, filtros de edad, *Ask to Buy* y reglas multijugador/cross-play
 - **Disponible**: iOS/Android
 - **Costo**: Gratuito
 
 ### **Nintendo Switch Parental Controls**
-- **Funciones**: Límites de tiempo, restricciones de contenido, informes mensuales
+- **Funciones**: Límites diarios con suspensión automática, control de **GameChat** en Switch 2, restricciones de edad (ESRB) e informes mensuales
 - **Disponible**: iOS/Android
 - **Costo**: Gratuito
 
@@ -563,8 +571,9 @@ Los videojuegos pueden ser herramientas maravillosas para el desarrollo cognitiv
 
 ---
 
-*Documento creado como parte de la Guía para Padres: Controles Parentales*
-*Para obtener guías específicas adicionales, consulta los otros documentos de esta colección*
+*Documento creado como parte de la Guía para Padres: Controles Parentales*  
+**📅 Última actualización:** 15 de Diciembre de 2026  
+**🔗 Consulta también:** [Seguridad en Juegos Móviles]({{ site.baseurl }}/seguridad-juegos-moviles/) | [Finanzas Digitales y Menores]({{ site.baseurl }}/finanzas-digitales-menores/) | [Seguridad en Fortnite y Epic]({{ site.baseurl }}/seguridad-fortnite-epic/)
 
 ---
 

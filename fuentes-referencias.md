@@ -3,6 +3,7 @@ layout: default
 title: "Fuentes y Referencias"
 description: "Biblioteca completa de más de 100 fuentes y referencias externas de organizaciones reconocidas internacionalmente"
 permalink: /fuentes-referencias/
+toc: true
 nav_previous:
   title: "Talleres Familiares"
   url: "/taller-familiar/"

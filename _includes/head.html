@@ -66,7 +66,7 @@
 <meta property="og:locale" content="es_ES" />
 <meta
     property="og:image"
-    content="{{ '/assets/img/og-image.png' | absolute_url }}"
+    content="{{ '/assets/img/og-image.svg' | absolute_url }}"
 />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -86,7 +86,7 @@
 />
 <meta
     name="twitter:image"
-    content="{{ '/assets/img/twitter-card.png' | absolute_url }}"
+    content="{{ '/assets/img/og-image.svg' | absolute_url }}"
 />
 <meta
     name="twitter:image:alt"
@@ -126,10 +126,6 @@
 <!-- Color del tema para móviles (tema oscuro) -->
 <meta name="theme-color" content="#1e2122" />
 <meta name="msapplication-TileColor" content="#1e2122" />
-<meta
-    name="msapplication-config"
-    content="{{ '/browserconfig.xml' | relative_url }}"
-/>
 
 <!-- Optimización para dispositivos Apple -->
 <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -162,13 +158,8 @@
             "name": "{{ site.author.name | default: 'Biblioteca de Seguridad Digital' }}",
             "logo": {
                 "@type": "ImageObject",
-                "url": "{{ '/assets/img/logo.png' | absolute_url }}"
+                "url": "{{ '/assets/img/logo.svg' | absolute_url }}"
             }
-        },
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": "{{ site.url }}/search?q={search_term_string}",
-            "query-input": "required name=search_term_string"
         },
         "inLanguage": "es-ES",
         "copyrightYear": "{{ 'now' | date: '%Y' }}",
@@ -193,7 +184,7 @@
             "name": "{{ site.title }}",
             "logo": {
                 "@type": "ImageObject",
-                "url": "{{ '/assets/img/logo.png' | absolute_url }}"
+                "url": "{{ '/assets/img/logo.svg' | absolute_url }}"
             }
         },
         "datePublished": "{{ page.date | date_to_xmlschema }}",
@@ -257,24 +248,3 @@
         padding: 0 1.5rem;
     }
 </style>
-
-<!-- Service Worker para funcionalidad offline (opcional) -->
-{% if jekyll.environment == 'production' %}
-<script>
-    if ("serviceWorker" in navigator) {
-        window.addEventListener("load", function () {
-            navigator.serviceWorker
-                .register("/sw.js")
-                .then(function (registration) {
-                    console.log("SW registered: ", registration);
-                })
-                .catch(function (registrationError) {
-                    console.log("SW registration failed: ", registrationError);
-                });
-        });
-    }
-</script>
-{% endif %}
-
-<!-- JavaScript personalizado para funcionalidades avanzadas -->
-<script src="{{ '/assets/js/main.js' | relative_url }}" async></script>

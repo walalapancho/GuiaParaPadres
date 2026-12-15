@@ -37,7 +37,8 @@ Presentamos una **biblioteca integral de recursos** sobre seguridad digital fami
 ### 🎮 **GUÍAS POR PLATAFORMA ESPECÍFICA**
 
 #### 🎯 **Gaming y Entretenimiento**
-- **[Controles en consolas]({{ site.baseurl }}/controles-consolas/)** - Configuración completa en PlayStation, Xbox, Nintendo Switch, incluyendo control de gastos y monitoreo
+- **[Controles en consolas]({{ site.baseurl }}/controles-consolas/)** - Configuración completa en PlayStation (PS5/PS4), Xbox, Nintendo Switch / Switch 2, incluyendo control de gastos y monitoreo
+- **[Seguridad en Juegos Móviles]({{ site.baseurl }}/seguridad-juegos-moviles/)** - Controles parentales en Brawl Stars (Supercell), Free Fire, Genshin Impact, compras dentro de apps y bloqueos en iOS/Android
 - **[Smart TV y streaming]({{ site.baseurl }}/controles-smart-tv/)** - Guía exhaustiva para Smart TVs (Roku, Apple TV, Fire TV, Chromecast), Netflix/Disney+, y supervisión familiar
 - **[Seguridad Roblox/Minecraft - Padres]({{ site.baseurl }}/SeguridadRobloxMinecraft_Padres/)** - Guía exhaustiva sobre riesgos específicos, configuraciones de seguridad paso a paso, y estrategias de supervisión
 - **[Seguridad Roblox/Minecraft - Niños]({{ site.baseurl }}/SeguridadRobloxMinecraft_Niños/)** - Reglas de seguridad explicadas de forma amigable y comprensible para niños
@@ -52,16 +53,17 @@ Presentamos una **biblioteca integral de recursos** sobre seguridad digital fami
 #### 📱 **Redes Sociales y Contenido**
 - **[Consumo Activo vs. Pasivo de Pantallas]({{ site.baseurl }}/consumo-activo-vs-pasivo/)** - Guía completa sobre diferencias entre consumo activo y pasivo, recomendaciones internacionales y estrategias por edad
 - **[Pantallas y Movimiento]({{ site.baseurl }}/pantallas-y-movimiento/)** - Aplicaciones, juegos y contenidos que fomentan la actividad física en niños y adolescentes
-- **[Seguridad en TikTok]({{ site.baseurl }}/seguridad-tiktok/)** - Algoritmos, riesgos de desafíos peligrosos, configuraciones de privacidad, y estrategias de supervisión por edad
-- **[Seguridad en YouTube]({{ site.baseurl }}/seguridad-youtube/)** - Manual completo sobre YouTube y YouTube Kids, diferencias clave, riesgos de contenido inapropiado, configuraciones avanzadas
-- **[Instagram y Threads]({{ site.baseurl }}/seguridad-instagram-threads/)** - Guía sobre Cuentas para Adolescentes 2025, modo nocturno, límites de contenido sensible y herramientas de supervisión
-- **[Seguridad en WhatsApp]({{ site.baseurl }}/seguridad-whatsapp/)** - Privacidad en grupos, silenciado de desconocidos, comprobación de privacidad y seguridad en Canales
-- **[Seguridad en Snapchat]({{ site.baseurl }}/seguridad-snapchat/)** - Snap Map (Modo Fantasma), Centro para Familias y educación sobre mensajes efímeros
+- **[Seguridad en TikTok y CapCut]({{ site.baseurl }}/seguridad-tiktok/)** - Algoritmos, riesgos de desafíos peligrosos, editor CapCut, configuraciones de privacidad y supervisión por edad
+- **[Seguridad en YouTube]({{ site.baseurl }}/seguridad-youtube/)** - Manual completo sobre YouTube, YouTube Kids, cuentas supervisadas para adolescentes y límites de Shorts
+- **[Instagram, Threads y BeReal]({{ site.baseurl }}/seguridad-instagram-threads/)** - Cuentas para adolescentes, herramientas de supervisión de Meta y privacidad/geolocalización en BeReal
+- **[Seguridad en WhatsApp y Telegram]({{ site.baseurl }}/seguridad-whatsapp/)** - Privacidad en grupos, controles parentales, canales y riesgos de grupos públicos en Telegram
+- **[Seguridad en Snapchat]({{ site.baseurl }}/seguridad-snapchat/)** - Centro para Familias, Trust Signals, control de My AI, Snap Map (Modo Fantasma) y mensajes efímeros
 - **[Discord para Padres]({{ site.baseurl }}/seguridad-discord-padres/)** - Guía exhaustiva para padres sobre Discord: qué es, riesgos, configuraciones de seguridad y supervisión responsable
 - **[Discord Seguro para Adolescentes]({{ site.baseurl }}/seguridad-discord-adolescentes/)** - Guía práctica para adolescentes sobre uso seguro de Discord, evitar riesgos y sacar el máximo provecho de las comunidades online
 
-#### 🎰 **Juegos de Azar y Adicciones**
+#### 🎰 **Juegos de Azar, Adicciones y Finanzas Digitales**
 - **[Prevención de Ludopatía en Adolescentes]({{ site.baseurl }}/prevencion-ludopatia-adolescentes/)** - Guía completa sobre identificación de señales de alerta, herramientas de prevención, recursos de ayuda y estrategias familiares para proteger a adolescentes de juegos de azar online y offline
+- **[Finanzas Digitales, Billeteras Juveniles y Estafas]({{ site.baseurl }}/finanzas-digitales-menores/)** - Controles de pago en Apple Cash Family y Google Wallet, cuentas juveniles en Latinoamérica (Mercado Pago, CuentaRUT, TuMACH, Teenpo, Dale!, Interbank) y prevención de fraudes online
 
 ### 🧩 **NECESIDADES ESPECIALES**
 
@@ -73,7 +75,8 @@ Presentamos una **biblioteca integral de recursos** sobre seguridad digital fami
 
 #### 📖 **Documentos Base**
 - **[Controles Parentales]({{ site.baseurl }}/controles-basicos/)** - Guía fundacional con conceptos básicos, herramientas generales, y mejores prácticas de supervisión digital
-- **[Controles Para Niños]({{ site.baseurl }}/ControlesParaNinos/)** - Explicación de controles parentales dirigida directamente a niños, con lenguaje sencillo y amigable
+- **[Guía Visual de Configuración en iPhone (iOS 27)]({{ site.baseurl }}/propuesta-guia-visual-interactiva/)** - Guía ilustrada paso a paso para configurar Tiempo en Pantalla en iPhone/iPad en 5–7 minutos
+- **[Controles Para Niños]({{ site.baseurl }}/ControlesParaNinos/)** - Explicación de controles parentales dirigida directamente a niños, con lenguaje sencillo, 4 escudos visuales y acuerdo familiar
 
 #### 🎓 **Recursos Educativos**
 - **[Guía para maestros]({{ site.baseurl }}/guia-maestros/)** - Manual completo para educadores con currícula por niveles, protocolos de crisis digital, comunicación con padres
@@ -95,8 +98,9 @@ Presentamos una **biblioteca integral de recursos** sobre seguridad digital fami
 
 ### 🤖 **RECURSOS DE INTELIGENCIA ARTIFICIAL**
 
-#### 📚 **Apoyo Educativo**
-- **[Uso de IA para Apoyar Tareas Escolares]({{ site.baseurl }}/uso-de-ia-para-tareas/)** - Guía completa para padres sobre cómo usar herramientas de IA gratuitas (ChatGPT, Claude, Copilot) para entender y explicar tareas escolares a los hijos, incluyendo mejores prácticas, ejemplos prácticos y plan de acción semanal
+#### 📚 **Apoyo Educativo y Controles Parentales**
+- **[Controles Parentales en Inteligencia Artificial]({{ site.baseurl }}/controles-ia/)** - Guía 2026–2027 sobre ChatGPT for Teens (Modo Estudio y Horas de Silencio), Google Gemini en Family Link, Apple Intelligence, Claude (18+) y Character.ai
+- **[Uso de IA para Apoyar Tareas Escolares]({{ site.baseurl }}/uso-de-ia-para-tareas/)** - Guía completa para padres sobre cómo usar herramientas de IA gratuitas (ChatGPT, Gemini, Copilot) para entender y explicar tareas escolares a los hijos, incluyendo mejores prácticas, ejemplos prácticos y plan de acción semanal
 - **[Seguridad ante IA y Deepfakes]({{ site.baseurl }}/seguridad-ia-deepfakes/)** - Cómo identificar contenido generado por IA, riesgos de deepfakes no consensuados y educación sobre el consentimiento digital
 
 ---
@@ -154,9 +158,9 @@ Este trabajo está licenciado bajo Creative Commons BY-SA 4.0 - ¡libre para usa
 
 ### 📊 Información del Proyecto
 
-**📅 Última actualización:** 10 de Junio de 2026  
+**📅 Última actualización:** 15 de Diciembre de 2026  
 **🌍 Disponible para:** Chile, Perú, Colombia, México, Argentina  
-**📚 Recursos:** 28+ documentos especializados | 900+ páginas de contenido
+**📚 Recursos:** 38+ guías especializadas | 950+ páginas de contenido
 
 ### ⭐ ¿Te ha sido útil?
 

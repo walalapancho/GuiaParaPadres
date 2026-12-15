@@ -481,4 +481,9 @@ La prevención de la ludopatía en adolescentes requiere un enfoque integral que
 
 **💡 Consejo Final**: La mejor herramienta de prevención es una relación fuerte y comunicativa con tu hijo adolescente. Mantén las líneas de comunicación abiertas y sé un modelo de comportamiento saludable.
 
-**🆘 Si necesitas ayuda inmediata**: No dudes en contactar a los servicios de emergencia locales o líneas de ayuda especializadas. La salud mental de tu hijo es prioridad. 
+**🆘 Si necesitas ayuda inmediata**: No dudes en contactar a los servicios de emergencia locales o líneas de ayuda especializadas. La salud mental de tu hijo es prioridad.
+
+---
+
+**📅 Última actualización:** 15 de Diciembre de 2026  
+**🔗 Consulta también:** [Seguridad en Juegos Móviles]({{ site.baseurl }}/seguridad-juegos-moviles/) | [Finanzas Digitales y Menores]({{ site.baseurl }}/finanzas-digitales-menores/) | [Controles en Consolas]({{ site.baseurl }}/controles-consolas/) 

@@ -221,11 +221,13 @@ class NavigationEnhancer {
   setupSmoothScrolling() {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', (e) => {
-        e.preventDefault();
         const targetId = anchor.getAttribute('href');
-        const target = document.querySelector(targetId);
-        
+        if (!targetId || targetId === '#') return;
+        const decodedId = decodeURIComponent(targetId.slice(1));
+        const target = document.getElementById(decodedId);
+
         if (target) {
+          e.preventDefault();
           // Offset para el header fijo
           const headerOffset = 80;
           const elementPosition = target.getBoundingClientRect().top;

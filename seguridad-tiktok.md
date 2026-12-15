@@ -3,6 +3,7 @@ layout: default
 title: "Guía de Seguridad en TikTok"
 description: "Guía detallada sobre algoritmos de TikTok, riesgos de desafíos peligrosos, configuraciones de privacidad y supervisión por edad"
 permalink: /seguridad-tiktok/
+toc: true
 ---
 
 # 📱 Guía Completa de Seguridad en TikTok para Padres

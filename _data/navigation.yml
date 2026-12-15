@@ -11,6 +11,10 @@ main:
   - title: "🛡️ Controles Básicos"
     url: "/controles-basicos/"
     description: "Guía fundamental de controles parentales"
+
+  - title: "📱 Guía Visual iPhone (iOS 27)"
+    url: "/propuesta-guia-visual-interactiva/"
+    description: "Configuración paso a paso en iPhone y iPad en 5-7 minutos"
   
   - title: "🧠 Activo vs. Pasivo"
     url: "/consumo-activo-vs-pasivo/"
@@ -25,8 +29,36 @@ main:
     description: "Actividades comunitarias y familiares"
   
   - title: "🔬 Evidencia Científica"
-    url: "/GuiaParaPadres/estudios/"
+    url: "/estudios/"
     description: "Estudios e investigaciones sobre pantallas e infancia"
+
+  - title: "🚨 Crisis y Casos Reales"
+    url: "/casos-uso-especificos/"
+    description: "Protocolos de crisis digital y situaciones familiares reales"
+
+  - title: "🏃 Pantallas y Movimiento"
+    url: "/pantallas-y-movimiento/"
+    description: "Aplicaciones y juegos que fomentan la actividad física"
+
+  - title: "🎰 Prevención de Ludopatía"
+    url: "/prevencion-ludopatia-adolescentes/"
+    description: "Prevención de juegos de azar y microtransacciones en adolescentes"
+
+  - title: "🧩 Espectro Autista"
+    url: "/pantallas-autismo/"
+    description: "Uso responsable de pantallas y CAA en niños con autismo"
+
+  - title: "⚡ Tecnología y TDAH"
+    url: "/tecnologia-tdah-ninos/"
+    description: "Estrategias y herramientas adaptativas para niños con TDAH"
+
+  - title: "🏫 Red en Escuelas"
+    url: "/control-red-escuelas/"
+    description: "Controles de red institucionales para centros educativos"
+
+  - title: "🎓 IA para Tareas"
+    url: "/uso-de-ia-para-tareas/"
+    description: "Cómo usar IA para entender y explicar tareas escolares"
   
   - title: "📚 Referencias"
     url: "/fuentes-referencias/"
@@ -42,19 +74,35 @@ edades:
     url: "/apps-4-6-anos/"
     description: "Apps educativas y creatividad supervisada"
     
-  - title: "🌱 7-10 años"
+  - title: "🌱 7-10 años (Apps)"
+    url: "/apps-7-10-anos/"
+    description: "Recursos educativos avanzados de 7 a 10 años"
+
+  - title: "🌱 7-10 años (Seguridad)"
     url: "/seguridad-7-10-anos/"
     description: "Primeros pasos en internet seguro"
-    
-  - title: "🚀 11-18 años"
+
+  - title: "🧒 Controles para Niños"
+    url: "/ControlesParaNinos/"
+    description: "Explicación amigable de controles parentales para niños"
+
+  - title: "🚀 11-18 años (Padres)"
     url: "/controles-adolescentes/"
     description: "Transición hacia autonomía digital"
+
+  - title: "🎯 11-18 años (Adolescentes)"
+    url: "/seguridad-adolescentes/"
+    description: "Guía directa para adolescentes sobre privacidad y redes"
 
 # Navegación por plataformas
 plataformas:
   - title: "🎮 Consolas"
     url: "/controles-consolas/"
-    description: "PlayStation, Xbox, Nintendo Switch"
+    description: "PlayStation, Xbox, Nintendo Switch y Switch 2"
+
+  - title: "📱 Juegos Móviles"
+    url: "/seguridad-juegos-moviles/"
+    description: "Brawl Stars, Free Fire, Genshin Impact y compras in-app"
     
   - title: "📺 Smart TV"
     url: "/controles-smart-tv/"
@@ -64,9 +112,29 @@ plataformas:
     url: "/control-red-hogares/"
     description: "Filtrado para toda la familia"
     
-  - title: "📱 Redes Sociales"
+  - title: "📺 YouTube y YouTube Kids"
+    url: "/seguridad-youtube/"
+    description: "YouTube Kids, cuentas adolescentes y control de Shorts"
+
+  - title: "🧱 Roblox/Minecraft (Padres)"
+    url: "/SeguridadRobloxMinecraft_Padres/"
+    description: "Configuración y seguridad en Roblox y Minecraft para padres"
+
+  - title: "🧱 Roblox/Minecraft (Niños)"
+    url: "/SeguridadRobloxMinecraft_Niños/"
+    description: "Reglas de seguridad amigables para niños"
+
+  - title: "🎧 Discord (Padres)"
+    url: "/seguridad-discord-padres/"
+    description: "Centro Familiar, servidores y privacidad en Discord"
+
+  - title: "🎧 Discord (Adolescentes)"
+    url: "/seguridad-discord-adolescentes/"
+    description: "Uso seguro de comunidades y mensajes en Discord"
+
+  - title: "📱 TikTok y CapCut"
     url: "/seguridad-tiktok/"
-    description: "TikTok, YouTube, Instagram, seguridad social"
+    description: "Emparejamiento familiar, algoritmos y CapCut"
 
   - title: "📸 Instagram/Threads"
     url: "/seguridad-instagram-threads/"
@@ -92,9 +160,17 @@ plataformas:
     url: "/seguridad-twitch/"
     description: "Moderación de chat, susurros y donaciones"
 
-  - title: "🤖 IA y Deepfakes"
+  - title: "🤖 Controles en IA"
+    url: "/controles-ia/"
+    description: "ChatGPT for Teens, Gemini, Apple Intelligence y chatbots"
+
+  - title: "🧠 IA y Deepfakes"
     url: "/seguridad-ia-deepfakes/"
     description: "Detección de IA, consentimiento y riesgos"
+
+  - title: "💳 Finanzas Digitales"
+    url: "/finanzas-digitales-menores/"
+    description: "Billeteras juveniles en LATAM, Apple/Google Wallet y estafas"
 
 # Enlaces de emergencia por país
 emergencias:
