@@ -3,7 +3,7 @@ layout: default
 title: "Uso de Pantallas y Tecnología para Niños en el Espectro Autista"
 description: "Guía especializada sobre recomendaciones, beneficios y precauciones del uso de pantallas y tecnología para niños con autismo"
 permalink: /pantallas-autismo/
-date: 2026-03-17
+date: 2026-12-21
 author: "Equipo GuiaParaPadres"
 tags: ["autismo", "TEA", "pantallas", "tecnología", "comunicación alternativa"]
 keywords: "autismo, TEA, pantallas, tecnología assistiva, comunicación alternativa, aplicaciones educativas"
@@ -149,6 +149,22 @@ Nivel 4: Narrativas y comentarios espontáneos
 3. **Mediación humana**: Adulto presente durante uso tecnológico
 4. **Objetivos claros**: Cada sesión debe tener propósito específico
 
+### 🌐 **Seguridad Online y Cyberbullying**
+
+**Riesgos Específicos para Niños con TEA:**
+- Dificultad para reconocer señales sociales de engaño
+- Mayor vulnerabilidad a grooming online
+- Problemas para distinguir personas confiables
+- Menos capacidad para reportar acoso digital
+
+**Medidas de Protección:**
+- **Supervisión activa** de interacciones online, especialmente en redes sociales y juegos multijugador
+- **Educación explícita** sobre seguridad digital (no compartir información personal, reconocer comportamientos inapropiados)
+- **Configurar privacidad** en todas las plataformas
+- **Mantener diálogo abierto** sobre experiencias online
+- **Enseñar a identificar** y reportar cyberbullying
+- **Usar herramientas de control parental** que monitoricen actividad sin invadir privacidad excesiva
+
 ---
 
 ## 🛠️ **Tecnologías Assistivas Específicas**
@@ -168,6 +184,20 @@ Nivel 4: Narrativas y comentarios espontáneos
 - **Tablets con comunicadores**: Tobii Dynavox, PRC-Saltillo
 - **Relojes inteligentes**: Para recordatorios y rutinas
 - **Sensores de movimiento**: Para actividades interactivas
+
+### 🤖 **Tecnologías Asistidas por IA (Emergentes)**
+
+**Herramientas Prometedoras (2024-2025):**
+- **CAA con conciencia contextual**: Sistemas que sugieren opciones de comunicación basadas en el contexto de la conversación en tiempo real
+- **TwIPS**: Aplicación de mensajería con LLM que ayuda a interpretar tono emocional y sugerir reformulaciones de mensajes
+- **AACessTalk**: Sistema que guía a padres en conversaciones con niños mínimamente verbales y recomienda tarjetas de vocabulario contextual
+- **Reconocimiento de gestos y voz**: Herramientas de speech-to-text adaptadas a vocalizaciones no estereotípicas y gestos idiosincrásicos
+
+**Consideraciones Importantes:**
+- La IA no debe reemplazar la empatía humana ni el juicio clínico
+- Requiere alineación cultural y lingüística apropiada
+- Privacidad de datos y sesgos algorítmicos son preocupaciones clave
+- La personalización en tiempo real es la ventaja principal sobre sistemas tradicionales
 
 ---
 
@@ -228,17 +258,31 @@ Nivel 4: Narrativas y comentarios espontáneos
 
 ---
 
-## 🔬 **Evidencia Científica Reciente (2020-2024)**
+## 🔬 **Evidencia Científica Reciente (2020-2025)**
 
 ### 📈 **Estudios Destacados**
 
 **Comunicación Alternativa:**
 - **Estudio brasileño (2022)**: Sistemas CAA robustos aumentaron habilidades receptivas en 62.5%
 - **Investigación ecuatoriana (2022)**: Apps de realidad aumentada mejoraron socialización en niños con Asperger
+- **Context-aware AAC (2024)**: Prototipos con IA que ofrecen opciones de respuesta en tiempo real aumentaron participación lingüística en niños autistas
+- **TwIPS (2024)**: Aplicación de mensajería con LLM que ayuda a decodificar tono emocional y matices conversacionales, mostrando resultados positivos en 8 participantes autistas
+- **AACessTalk (2025)**: Sistema con IA que guía a padres y recomienda tarjetas de vocabulario contextual, aumentando frecuencia de conversación y turnos en 11 díadas padre-hijo
 
 **Tiempo de Pantalla:**
-- **Academia Americana de Pediatría (2024)**: Recomendaciones específicas para TEA difieren de población típica
-- **Estudio longitudinal chino (2023)**: Correlación entre tipo de contenido y desarrollo social
+- **Academia Americana de Pediatría (2024)**: Las guías generales de tiempo de pantalla aplican a niños con TEA, pero requieren adaptaciones específicas según necesidades individuales
+- **Estudio canadiense (2024)**: Desarrollo de directrices específicas para ciudadanía digital en niños con autismo, categorizadas en 6 secciones clave
+- **Revisión sistemática (2025)**: El uso excesivo de pantallas en niños preescolares con TEA se asocia con impactos significativos en comportamiento, emociones y calidad del sueño
+- **Estudio PLOS One (2024)**: Padres de niños con TEA expresan mayor preocupación sobre uso de medios, especialmente efectos en salud y comportamiento, pero no necesariamente sobre desarrollo o intensificación de síntomas
+
+**Nuevos Hallazgos sobre Beneficios:**
+- **Redes sociales y gaming (2025)**: Entornos digitales pueden ofrecer estructura y predictibilidad que reduce ansiedad social; niños autistas reportan menos necesidad de "camuflaje" en interacciones online
+- **Conexión social (2025)**: Medios digitales pueden fortalecer relaciones de amistad y proporcionar sentido de control, reduciendo estrés
+
+**Nuevos Riesgos Identificados:**
+- **Cyberbullying y explotación (2024)**: Niños con TEA son más vulnerables debido a dificultades para reconocer señales sociales y distinguir personas confiables
+- **Uso pasivo (2025)**: Tendencia a usar medios de manera más pasiva (ver videos) que activa, limitando oportunidades para desarrollar habilidades sociales del mundo real
+- **Trastorno de juego (2024)**: Mayor riesgo de desarrollar patrones de juego problemáticos debido a desafíos con control de impulsos y transiciones
 
 ### 🧬 **Mecanismos Neurológicos**
 
@@ -300,6 +344,12 @@ Nivel 4: Narrativas y comentarios espontáneos
 1. *"Tecnología Assistiva para el desarrollo de crianças con TEA"* - Revista EaD em Foco (2020)
 2. *"El cuento infantil como estrategia para potenciar el lenguaje en niños con autismo"* - EDUCARE (2021)  
 3. *"Uso de aplicaciones con realidad aumentada para mejorar la socialización"* - Digital Publisher (2022)
+4. *"Preliminary Investigation of Context-Aware Augmentative and Alternative Communication"* - Folia Phoniatrica et Logopaedica (2024)
+5. *"TwIPS: A Large Language Model Powered Texting Application"* - ACM ASSETS Conference (2024)
+6. *"AACessTalk: Fostering Communication between Minimally Verbal Autistic Children and Parents"* - arXiv (2025)
+7. *"Digital media use in children with autism: balancing benefits and risks"* - Journal of Research in Nursing (2025)
+8. *"Digital citizenship among children and youth with autism"* - Paediatrics & Child Health (2024)
+9. *"Media use among children with ASD: Perspectives and concerns of parents"* - PLOS One (2024)
 
 ---
 
@@ -307,8 +357,8 @@ Nivel 4: Narrativas y comentarios espontáneos
 
 > **Esta guía se actualiza cada 6 meses** con nueva evidencia científica y recomendaciones de expertos.
 
-**Última actualización**: 17 de Marzo de 2026  
-**Próxima revisión**: Diciembre 2025
+**Última actualización**: 21 de Diciembre de 2026
+**Próxima revisión**: Junio 2027
 
 ---
 
