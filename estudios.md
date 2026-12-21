@@ -37,12 +37,12 @@ La AAP mantiene sus recomendaciones actualizadas sobre [tiempo de pantalla para 
 
 ---
 
-## 📊 Estudios Científicos Recientes (2020-2024)
+## 📊 Estudios Científicos Recientes (2020-2026)
 
 ### 1. **Efectos en el Desarrollo Cognitivo**
 
 #### Meta-análisis: "Effects of screen exposure on young children's cognitive development" (2022)
-- **Fuente:** Frontiers in Psychology (PMC9431368)
+- **Fuente:** [Frontiers in Psychology](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.923370/full) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9431368/)
 - **Autores:** Guellai, B., Somogyi, E., Esseily, R., & Chopin, A.
 - **Hallazgos principales:**
   - El **efecto déficit de video**: los niños aprenden menos de las pantallas que de las interacciones reales
@@ -50,7 +50,7 @@ La AAP mantiene sus recomendaciones actualizadas sobre [tiempo de pantalla para 
   - El contexto de visualización es más importante que la cantidad de tiempo
 
 #### Estudio longitudinal japonés (2023)
-- **Fuente:** JAMA Pediatrics
+- **Fuente:** [JAMA Pediatrics](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2808593)
 - **Autores:** Takahashi, I., et al.
 - **Muestra:** 7,097 niños
 - **Hallazgos:**
@@ -61,7 +61,7 @@ La AAP mantiene sus recomendaciones actualizadas sobre [tiempo de pantalla para 
 ### 2. **Impacto en el Desarrollo del Lenguaje**
 
 #### Revisión sistemática (2024): "The Relationship between Language and Technology"
-- **Fuente:** Brain Sciences
+- **Fuente:** [Brain Sciences](https://www.mdpi.com/2076-3425/14/1/27)
 - **Autores:** Massaroni, V., et al.
 - **Conclusiones:**
   - Asociación negativa consistente entre tiempo de pantalla y desarrollo del lenguaje
@@ -69,7 +69,7 @@ La AAP mantiene sus recomendaciones actualizadas sobre [tiempo de pantalla para 
   - El contenido dirigido a adultos es especialmente perjudicial
 
 #### Estudio canadiense (2022): "Screen time and developmental health"
-- **Fuente:** BMC Public Health
+- **Fuente:** [BMC Public Health](https://link.springer.com/article/10.1186/s12889-022-12701-3) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/35168575/)
 - **Muestra:** 2,983 niños
 - **Resultados:**
   - Los niños con >1 hora de pantalla diaria mostraron:
@@ -79,6 +79,7 @@ La AAP mantiene sus recomendaciones actualizadas sobre [tiempo de pantalla para 
 ### 3. **Efectos en el Sueño**
 
 #### Revisión sistemática (2021): "Screen time and sleep in European children"
+- **Fuente:** [BMC Public Health](https://link.springer.com/article/10.1186/s12889-021-11640-9)
 - **Autores:** Lund, L., et al.
 - **Hallazgos:**
   - La exposición a pantallas se asocia con:
@@ -90,11 +91,64 @@ La AAP mantiene sus recomendaciones actualizadas sobre [tiempo de pantalla para 
 ### 4. **Desarrollo Socioemocional**
 
 #### Estudio longitudinal (2023): "Toddler Screen Time and ADHD symptoms"
-- **Fuente:** Child Psychiatry and Human Development
+- **Fuente:** [Child Psychiatry & Human Development](https://link.springer.com/article/10.1007/s10578-024-01785-0) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12341046/)
 - **Autores:** Hill, M.M., et al.
 - **Resultados:**
   - Asociación entre tiempo de pantalla temprano y síntomas de ADHD posteriores
   - Efectos más pronunciados en niños varones
+
+### 5. **Estudios Recientes 2025-2026**
+
+#### Estudio longitudinal neozelandés (2026): "Longitudinal associations between screen time and children's language, early educational skills, and peer social functioning"
+- **Fuente:** [Developmental Psychology](https://doi.org/10.1037/dev0001907) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/39786801/)
+- **Muestra:** 6,281 niños
+- **Hallazgos:**
+  - Más de 1.5 horas diarias a los 2 años se asoció con lenguaje y habilidades educativas por debajo del promedio a los 4.5 años
+  - Más de 2.5 horas diarias se asoció con problemas de relaciones sociales a los 8 años
+  - Efectos negativos persistieron después de controlar factores socioeconómicos
+
+#### Estudio de cohorte escocesa (2026): "Screen Use and Emotional, Behavioral, and Social Development in Children"
+- **Fuente:** [JAMA Network Open](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2852392) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13434863/)
+- **Muestra:** 3,786 niños seguidos a los 5, 10 y 15 años
+- **Hallazgos:**
+  - No se encontraron asociaciones significativas entre uso de pantallas y dificultades de desarrollo a los 5 y 10 años después de ajustar por funcionamiento familiar
+  - A los 15 años, solo el uso muy alto de videojuegos se asoció con mayores dificultades
+  - El uso temprano alto de pantallas se asoció con mayores dificultades a los 10 años, pero no a los 15 años
+  - **Conclusión:** Las guías que se enfocan solo en la duración del tiempo de pantalla tienen limitaciones
+
+#### Estudio húngaro (2026): "Beyond screen time: how screen use context is associated with developmental outcomes"
+- **Fuente:** [Frontiers in Public Health](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1934086/pdf) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/43121387/)
+- **Muestra:** 2,569 niños
+- **Hallazgos:**
+  - El contexto de uso (durante tareas domésticas, comidas, hora de dormir, o para calmar) fue un predictor independiente de retrasos en el desarrollo
+  - Mayor evidencia observada para habilidades motoras finas y resolución de problemas
+  - Los niveles más altos de tiempo de pantalla a los 18 meses se asociaron con mayores probabilidades de retrasos en comunicación, motoras finas, resolución de problemas y habilidades personales-sociales a los 3 años
+
+#### Estudio chino (2025): "Screen Exposure and Early Childhood Development"
+- **Fuente:** [Child: Care, Health and Development](https://doi.org/10.1111/cch.70191) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/41448141/)
+- **Muestra:** Cohorte de nacimiento de Wuhan
+- **Hallazgos:**
+  - Exposición a pantallas de 60 minutos o más por día se asoció significativamente con menor desarrollo cognitivo y socioemocional
+  - Cualquier duración de exposición a dispositivos móviles se correlacionó negativamente con el desarrollo socioemocional
+  - Menos de 30 minutos diarios de contenido educativo mostró asociación positiva con desarrollo cognitivo
+  - Las asociaciones fueron mediadas por interrupciones en patrones de sueño y reducción del tiempo de interacción materna
+
+#### Meta-análisis de neuroimagen (2026): "Quantity and quality of children's screen use and their neural and associated behavioral outcomes"
+- **Fuente:** [Child Development (Oxford Academic)](https://academic.oup.com/chidev/advance-article-abstract/doi/10.1093/chidev/aacag212/9103314) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/43055674/)
+- **Hallazgos:**
+  - Sintetizó 23 estudios de neuroimagen de niños de 0-8 años
+  - Mayor exposición a pantallas se asoció con menor activación prefrontal, actividad cortical alterada, diferencias en vías de materia blanca y menor mielinización en regiones de lenguaje y cognición
+  - Medios interactivos y multimodales, gamificación educativa y uso conjunto con cuidadores mejoraron redes que soportan lenguaje, percepción y habilidades socioemocionales
+  - Medios no educativos mostraron efectos nulos
+  - **Conclusión:** Las discusiones sobre uso de pantallas deben ir más allá de la duración para considerar diseño, contenido y contexto
+
+#### Estudio de desarrollo cerebral (2026): "Longitudinal associations of screen time with brain development and expressive language skills"
+- **Fuente:** [iScience (Cell Press)](https://www.cell.com/iscience/fulltext/S2589-0042(26)03241-4?rss=yes) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13691273/)
+- **Muestra:** 70 niños pequeños con MRI estructural
+- **Hallazgos:**
+  - Mayor tiempo de pantalla a los 2 años se asoció con habilidades de lenguaje expresivo más pobres
+  - El volumen del pars triangularis derecho moderó la asociación entre habilidades de lenguaje a los 2 años y tiempo de pantalla a los 3 años
+  - Los hallazgos respaldan las guías de limitar el uso de pantallas durante la primera infancia, una ventana sensible para el desarrollo del lenguaje y cerebral
 
 ---
 
@@ -312,7 +366,7 @@ La AAP mantiene sus recomendaciones actualizadas sobre [tiempo de pantalla para 
 
 **Esta página se actualiza regularmente** con la evidencia científica más reciente. La investigación sobre el impacto de las pantallas en el desarrollo infantil continúa evolucionando, y nuevos estudios proporcionan constantemente información valiosa para padres, educadores y profesionales de la salud.
 
-**Última actualización:** 17 de Marzo de 2026
+**Última actualización:** 21 de Diciembre de 2026
 
 ---
 

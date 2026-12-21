@@ -738,7 +738,7 @@ COMUNICACIÓN FAMILIAR:
 
 ---
 
-**📅 Última actualización:** 2 de Noviembre de 2026
+**📅 Última actualización:** 21 de Diciembre de 2026
 
 *Documento creado como parte de la Guía para Padres: Controles Parentales*
 *Para guías complementarias, consulta "SeguridadYouTube.md" y otros documentos de esta colección* 
