@@ -90,7 +90,8 @@ La tecnología no tiene que ser sedentaria. Existe una amplia gama de aplicacion
 ### **🎮 Nintendo Switch**
 
 #### **Juegos de Baile:**
-- **Just Dance 2024** - Baile con canciones populares
+- **Just Dance 2026 Edition** - Baile con 40 canciones nuevas
+- **Just Dance: Decades of Hits** - Música clásica de cada década
 - **Dance Central** - Baile con seguimiento de movimiento
 - **Zumba: Burn It Up!** - Baile fitness con rutinas de Zumba
 
@@ -370,7 +371,7 @@ La tecnología no tiene que ser sedentaria. Existe una amplia gama de aplicacion
 
 ---
 
-**📅 Última actualización:** 17 de Marzo de 2026  
+**📅 Última actualización:** 21 de Diciembre de 2026  
 **🏃‍♂️ Objetivo:** Fomentar actividad física a través de tecnología  
 **🎯 Enfoque:** Equilibrio entre tecnología activa y deportes tradicionales
 
